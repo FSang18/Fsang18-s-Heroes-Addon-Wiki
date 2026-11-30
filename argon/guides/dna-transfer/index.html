@@ -351,6 +351,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -400,6 +404,34 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../armor-hiding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor Hiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
               
@@ -569,6 +601,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#outcomes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outcomes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#transfer-cost" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -658,6 +701,34 @@
     
   
     Path Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recipe-datagen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recipe Datagen
   
 
     
@@ -1008,6 +1079,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#outcomes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outcomes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#transfer-cost" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1298,6 +1380,10 @@
 <td><code>processing_ticks</code></td>
 <td>How long the transfer takes, in ticks (20 = one second). Default: 100.</td>
 </tr>
+<tr>
+<td><code>outcomes</code></td>
+<td>A list of things that can happen when this power is granted. See <a href="#outcomes">Outcomes</a>. Default: none.</td>
+</tr>
 </tbody>
 </table>
 <p>Whose costs a transfer uses: an extraction uses the power taken out, a grant or an overwrite the power that arrives, and an exchange (which moves both) the larger of the two for each of the three numbers.</p>
@@ -1309,6 +1395,71 @@
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">{</span><span class="w"> </span><span class="nt">"power"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fsang:marvel/mutant/toad"</span><span class="p">,</span><span class="w"> </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
+<h2 id="outcomes">Outcomes</h2>
+<p>A power can decide what happens when it is given to someone, with an optional <code>outcomes</code> list in its transfer entry. Without one, a transfer works as described above.</p>
+<p>When a transfer that grants the power finishes, the outcomes are tried in order, like if, else if and else. The first one whose <code>conditions</code> pass and whose <code>chance</code> succeeds is used, and the rest are ignored. If none is chosen, the transfer is a normal one, so end the list with an entry without conditions if there has to be an "else". Conditions are checked at the moment the transfer finishes.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>conditions</code></td>
+<td>One Palladium condition or a list of them, checked on the player. All have to pass. Default: always.</td>
+</tr>
+<tr>
+<td><code>chance</code></td>
+<td>From 0 to 1, the chance this outcome is taken when its conditions pass. When it fails, the next outcome is tried. Default: 1.</td>
+</tr>
+<tr>
+<td><code>powers</code></td>
+<td>The powers granted in place of the vial's power. Left out, the vial's power is granted. An empty list grants nothing: the transfer fails and the player's powers stay as they were.</td>
+</tr>
+<tr>
+<td><code>use_vial</code></td>
+<td>Whether the vial is emptied when its own power is not granted. A vial whose power is granted is always emptied. Default: <code>true</code>.</td>
+</tr>
+<tr>
+<td><code>damage</code></td>
+<td><code>amount</code>, with an optional <code>damage_type</code> (default <code>argon:dna_transfer</code>) and <code>lethal</code> (default <code>false</code>, which never takes the player below half a heart).</td>
+</tr>
+<tr>
+<td><code>actions</code></td>
+<td>Palladium actions run on the player.</td>
+</tr>
+<tr>
+<td><code>message</code></td>
+<td>A text component sent to the player.</td>
+</tr>
+</tbody>
+</table>
+<p>A transfer also fails when none of the listed <code>powers</code> can be given, for example when the player has no free superpower slot.</p>
+<p>This super soldier serum works well with a strong enough Vita Ray effect, may turn someone exposed to gamma rays into something else, and otherwise can kill:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="p">{</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="w">  </span><span class="nt">"power"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mypack:super_soldier"</span><span class="p">,</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="w">  </span><span class="nt">"outcomes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="w">    </span><span class="p">{</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="w">      </span><span class="nt">"conditions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"palladium:has_effect"</span><span class="p">,</span><span class="w"> </span><span class="nt">"effects"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mypack:gamma_rays"</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.8</span><span class="p">,</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="w">      </span><span class="nt">"powers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"mypack:hulk"</span><span class="p">],</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="w">      </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Something is very wrong..."</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="w">    </span><span class="p">},</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="w">    </span><span class="p">{</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="w">      </span><span class="nt">"conditions"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:effect_amplifier"</span><span class="p">,</span><span class="w"> </span><span class="nt">"effect"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mypack:vita_rays"</span><span class="p">,</span><span class="w"> </span><span class="nt">"min_amplifier"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="w">      </span><span class="nt">"chance"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.9</span>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="w">    </span><span class="p">},</span>
+<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a><span class="w">    </span><span class="p">{</span>
+<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a><span class="w">      </span><span class="nt">"powers"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a><span class="w">      </span><span class="nt">"damage"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"amount"</span><span class="p">:</span><span class="w"> </span><span class="mi">1000</span><span class="p">,</span><span class="w"> </span><span class="nt">"lethal"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a><span class="w">      </span><span class="nt">"message"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"The serum rejected you."</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a><span class="p">}</span>
+</code></pre></div>
+<p><a href="../../reference/conditions/#argoneffect_amplifier"><code>argon:effect_amplifier</code></a> checks the level of an effect, where an amplifier of 0 is level I.</p>
 <h2 id="transfer-cost">Transfer cost</h2>
 <p>A transfer costs 2,000 FE to start plus 30 FE a tick (5,000 FE in all over 100 ticks). A power can set its own numbers with <code>energy_cost_to_start</code>, <code>energy_cost_per_tick</code> and <code>processing_ticks</code> in its transfer file. Set both costs to 0 and that power needs no energy at all.</p>
 <h2 id="power-block">Power Block</h2>
