@@ -6,7 +6,7 @@ title: Dynamic Textures
 
 <p class="argon-intro">Dynamic textures change while the game runs. These are the ones Argon adds.</p>
 
-<p class="argon-count">4 listed &middot; Argon 1.1.0</p>
+<p class="argon-count">4 listed &middot; Argon 1.1.6</p>
 
 ### Armor Or Skin Texture {#argonarmor_or_skin}
 
@@ -32,7 +32,7 @@ title: Dynamic Textures
 
 <div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:chest_armor</code></div>
 
-<div class="argon-desc">Uses the texture of the player's active "suit_chestplate" render layer, so an overlay like argon:female_chest always matches the worn suit. Shows the missing texture if no such layer is active.</div>
+<div class="argon-desc">Uses the texture of the player's active "suit_chestplate" render layer, or "tight_suit_chestplate" if there is none, so an overlay like argon:female_chest always matches the worn suit. Shows the missing texture if neither is active.</div>
 
 === "Example"
 

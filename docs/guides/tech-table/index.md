@@ -52,3 +52,5 @@ Both can use the same [module functions](../../reference/module-functions.md) to
 | `time` | Crafting time in ticks. `0` is instant. | No | `100` |
 
 When the player presses Craft, the table takes the ingredients and runs a timer. It keeps going with the screen closed, and the finished items wait in the output slots.
+
+Java mods can generate these recipes instead of writing them by hand. See [Recipe Data Generation](../recipe-datagen.md).

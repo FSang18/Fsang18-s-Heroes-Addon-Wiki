@@ -140,6 +140,7 @@ All fields except `power` / `power_tag` are optional and the values above are th
 | `energy_cost_to_start` | Energy (FE) taken from the Power Block when a transfer of this power starts. Default: 2000. |
 | `energy_cost_per_tick` | Energy (FE) taken every tick while it runs. Default: 30. |
 | `processing_ticks` | How long the transfer takes, in ticks (20 = one second). Default: 100. |
+| `outcomes` | A list of things that can happen when this power is granted. See [Outcomes](#outcomes). Default: none. |
 
 Whose costs a transfer uses: an extraction uses the power taken out, a grant or an overwrite the power that arrives, and an exchange (which moves both) the larger of the two for each of the three numbers.
 
@@ -158,6 +159,51 @@ Examples:
 ```json
 { "power": "fsang:marvel/mutant/toad", "enabled": false }
 ```
+
+## Outcomes
+
+A power can decide what happens when it is given to someone, with an optional `outcomes` list in its transfer entry. Without one, a transfer works as described above.
+
+When a transfer that grants the power finishes, the outcomes are tried in order, like if, else if and else. The first one whose `conditions` pass and whose `chance` succeeds is used, and the rest are ignored. If none is chosen, the transfer is a normal one, so end the list with an entry without conditions if there has to be an "else". Conditions are checked at the moment the transfer finishes.
+
+| Field | Meaning |
+| --- | --- |
+| `conditions` | One Palladium condition or a list of them, checked on the player. All have to pass. Default: always. |
+| `chance` | From 0 to 1, the chance this outcome is taken when its conditions pass. When it fails, the next outcome is tried. Default: 1. |
+| `powers` | The powers granted in place of the vial's power. Left out, the vial's power is granted. An empty list grants nothing: the transfer fails and the player's powers stay as they were. |
+| `use_vial` | Whether the vial is emptied when its own power is not granted. A vial whose power is granted is always emptied. Default: `true`. |
+| `damage` | `amount`, with an optional `damage_type` (default `argon:dna_transfer`) and `lethal` (default `false`, which never takes the player below half a heart). |
+| `actions` | Palladium actions run on the player. |
+| `message` | A text component sent to the player. |
+
+A transfer also fails when none of the listed `powers` can be given, for example when the player has no free superpower slot.
+
+This super soldier serum works well with a strong enough Vita Ray effect, may turn someone exposed to gamma rays into something else, and otherwise can kill:
+
+```json
+{
+  "power": "mypack:super_soldier",
+  "outcomes": [
+    {
+      "conditions": { "type": "palladium:has_effect", "effects": "mypack:gamma_rays" },
+      "chance": 0.8,
+      "powers": ["mypack:hulk"],
+      "message": { "text": "Something is very wrong..." }
+    },
+    {
+      "conditions": { "type": "argon:effect_amplifier", "effect": "mypack:vita_rays", "min_amplifier": 2 },
+      "chance": 0.9
+    },
+    {
+      "powers": [],
+      "damage": { "amount": 1000, "lethal": true },
+      "message": { "text": "The serum rejected you." }
+    }
+  ]
+}
+```
+
+[`argon:effect_amplifier`](../reference/conditions.md#argoneffect_amplifier) checks the level of an effect, where an amplifier of 0 is level I.
 
 ## Transfer cost
 

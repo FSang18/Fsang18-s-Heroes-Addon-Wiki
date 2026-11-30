@@ -14,4 +14,6 @@ Longer explanations of the bigger systems in Argon. For single abilities and con
 <a class="home-card hc-guide" href="throwable-item/" style="--c:#f59e0b"><span class="home-ico"></span><b>Throwable Item</b><span>Makes any item throwable, with bounce, return, recall, homing and more.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-guide" href="tech-table/" style="--c:#34d399"><span class="home-ico"></span><b>Tech Table</b><span>Timed crafting, modules, and custom item slots, all from JSON.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-guide" href="dna-transfer/" style="--c:#94a3b8"><span class="home-ico"></span><b>DNA Transfer Station</b><span>A multiblock machine that moves powers between players and vials.</span><i class="home-go">&rarr;</i></a>
+<a class="home-card hc-guide" href="armor-hiding/" style="--c:#38bdf8"><span class="home-ico"></span><b>Armor Hiding</b><span>Let a render layer such as a jacket cover the armor beneath it.</span><i class="home-go">&rarr;</i></a>
+<a class="home-card hc-guide" href="recipe-datagen/" style="--c:#fb923c"><span class="home-ico"></span><b>Recipe Datagen</b><span>Generate Tech Table and Chemical Synthesizer recipes from Java.</span><i class="home-go">&rarr;</i></a>
 </div>

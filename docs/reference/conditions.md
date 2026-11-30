@@ -6,7 +6,7 @@ title: Conditions
 
 <p class="argon-intro">Conditions are checks that return true or false. They are used in ability states, targets, visibility rules and anywhere else a condition is accepted. Every condition that comes with Argon is listed below.</p>
 
-<p class="argon-count">61 listed &middot; Argon 1.1.0</p>
+<p class="argon-count">62 listed &middot; Argon 1.1.6</p>
 
 ### Ability Bar Active {#argonability_bar_active}
 
@@ -387,6 +387,28 @@ title: Conditions
 
 ---
 
+### Effect Amplifier {#argoneffect_amplifier}
+
+<div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:effect_amplifier</code></div>
+
+<div class="argon-desc">True while the entity has an effect at an amplifier within the given range. Amplifier 0 is level I.</div>
+
+=== "Settings"
+
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>effect</code></td><td>Identifier</td><td>The ID of the mob effect.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>min_amplifier</code></td><td>Integer (&gt;= 0)</td><td>The lowest amplifier that counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0</td></tr><tr><td><code>max_amplifier</code></td><td>Integer (&gt;= 0)</td><td>The highest amplifier that counts. Left out, there is no limit.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
+
+=== "Example"
+
+    ```json
+    {
+      "type": "argon:effect_amplifier",
+      "effect": "minecraft:regeneration",
+      "min_amplifier": 2
+    }
+    ```
+
+---
+
 ### Falling {#argonfalling}
 
 <div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:falling</code></div>
@@ -646,7 +668,7 @@ title: Conditions
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>The player slot holding the customized item.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>tech_slot</code></td><td>Identifier</td><td>Only check the Customize slot with this ID.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>items</code></td><td>String, String[]</td><td>Only count these items or item tags.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>The slot of the item whose Customize slots are checked.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>tech_slot</code></td><td>Identifier</td><td>Only this Customize slot is checked. Unset, any of them counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>items</code></td><td>Item ID(s) / Tag</td><td>The item or items, or #tag, that count. Unset, any item counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
 
 === "Example"
 
@@ -1171,11 +1193,11 @@ title: Conditions
 
 <div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:tech_toggle</code></div>
 
-<div class="argon-desc">True while a Tech Table Customize button is switched on for the item in the given player slot.</div>
+<div class="argon-desc">True while a Tech Table Customize button is switched on for the item in the given player slot, or, for a button with options, while the given option is chosen.</div>
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>The player slot holding the customized item.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>toggle</code></td><td>Identifier</td><td>The ID of the button.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>The slot of the item that is checked.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>toggle</code></td><td>Identifier</td><td>The ID of the Customize button that is checked.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>option</code></td><td>String</td><td>For a button with options, the ID of the option that has to be chosen. Left out, any option counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
 
 === "Example"
 

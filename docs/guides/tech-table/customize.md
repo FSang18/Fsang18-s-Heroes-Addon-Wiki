@@ -91,10 +91,37 @@ While a core is in the gauntlet, it gives the power in the main hand. A netherit
 | `title` | The button's label. | Yes | |
 | `on` | Text shown after the title while on. | No | "ON" |
 | `off` | Text shown after the title while off. | No | "OFF" |
-| `component` | A true or false data component to store the state in, so models and render layers can read it. | No | Stored by Argon |
+| `component` | A data component to store the button's state in, so models and render layers can read it. An on and off button needs a true or false component, an option button a text component. | No | Stored by Argon |
 | `requires` | Slot IDs that must be filled for the button to appear. | No | Empty |
 | `functions` | Functions active while the button is on. | No | Empty |
 | `off_functions` | Functions active while the button is off. | No | Empty |
+| `options` | A list of choices that turns this into an [option button](#option-buttons). | No | Empty |
+
+### Option buttons
+
+A button with `options` shows the chosen option's name and steps to the next one on each click, wrapping round at the end. The first option is chosen until the player picks another, and the choice stays on the item even while a required slot is empty.
+
+```json
+"toggles": [
+  {
+    "id": "example:crest",
+    "title": "Crest",
+    "requires": ["example:core"],
+    "options": [
+      { "id": "wings", "name": "Wings", "functions": [ { "type": "argon:tooltip", "text": "Winged crest" } ] },
+      { "id": "horns", "name": "Horns" }
+    ]
+  }
+]
+```
+
+| Key | Description | Required | Fallback |
+|---|---|---|---|
+| `id` | A name for the option, unique within the button. | Yes | |
+| `name` | The text shown on the button while the option is chosen. | Yes | |
+| `functions` | Functions active while the option is chosen. | No | Empty |
+
+The button's own `functions` apply whenever the button is available, and `on`, `off` and `off_functions` are not used. With a `component`, the chosen option's ID is written to that text component, and the component goes back to the item's default when a required slot is emptied.
 
 ## Color pickers
 
@@ -128,6 +155,19 @@ Powers added by `argon:add_power` need nothing else. For your own powers, two co
 
 ```json
 "state": { "enabling": { "type": "argon:tech_toggle", "slot": "mainhand", "toggle": "example:overdrive" } }
+```
+
+For an option button, add `option` to check which one is chosen:
+
+```json
+"state": {
+  "enabling": {
+    "type": "argon:tech_toggle",
+    "slot": "mainhand",
+    "toggle": "example:crest",
+    "option": "wings"
+  }
+}
 ```
 
 See [Conditions](../../reference/conditions.md) for every setting.
