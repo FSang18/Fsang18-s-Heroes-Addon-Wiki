@@ -355,6 +355,8 @@
       
         
       
+        
+      
     
     
     
@@ -421,6 +423,34 @@
     
   
     Armor Hiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../stand-curios/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor Stand Curios
   
 
     
@@ -603,7 +633,7 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_9" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -625,14 +655,14 @@
             </a>
             
               
-              <label class="md-nav__link " for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+              <label class="md-nav__link " for="__nav_3_9" id="__nav_3_9_label" tabindex="0">
                 <span class="md-nav__icon md-icon"></span>
               </label>
             
           </div>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_3_8">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -722,6 +752,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On the screen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#file-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -760,6 +801,17 @@
     <span class="md-ellipsis">
       
         Option buttons
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buttons-that-follow-other-buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Buttons that follow other buttons
       
     </span>
   </a>
@@ -1116,6 +1168,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#on-the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        On the screen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#file-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1154,6 +1217,17 @@
     <span class="md-ellipsis">
       
         Option buttons
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#buttons-that-follow-other-buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Buttons that follow other buttons
       
     </span>
   </a>
@@ -1289,6 +1363,14 @@
 <a id="__codelineno-0-42" name="__codelineno-0-42" href="#__codelineno-0-42"></a><span class="p">}</span>
 </code></pre></div>
 <p>While a core is in the gauntlet, it gives the power in the main hand. A netherite core also adds attack damage. The Overdrive button appears once a core is in, and the Trim color picker appears once the chip is in.</p>
+<h2 id="on-the-screen">On the screen</h2>
+<p>Slots are on the left. Color pickers and buttons share a panel on the right, under a <strong>Color</strong> tab and a <strong>Style</strong> tab, and an item with no color to edit opens straight to Style.</p>
+<ul>
+<li>The Style tab shows buttons as dials: an icon between two arrows. The icon is the item with that button's choice applied, and pointing at it names the button and the choice. The right arrow, or the icon, steps to the next choice and the left arrow steps back.</li>
+<li>The panel shows five dials at a time and scrolls with the mouse wheel.</li>
+<li>The slot column shows three slots at a time and scrolls when there are more.</li>
+<li>The chestplate button in the top right corner shows or hides the armor the player is wearing in the preview, and is lit while armor is shown. It starts hidden and is remembered until the game closes. A worn piece in the same armor slot as the item being edited is left off.</li>
+</ul>
 <h2 id="file-settings">File settings</h2>
 <table>
 <thead>
@@ -1412,19 +1494,19 @@
 </tr>
 <tr>
 <td><code>title</code></td>
-<td>The button's label.</td>
+<td>The button's name.</td>
 <td>Yes</td>
 <td></td>
 </tr>
 <tr>
 <td><code>on</code></td>
-<td>Text shown after the title while on.</td>
+<td>The choice shown while on.</td>
 <td>No</td>
 <td>"ON"</td>
 </tr>
 <tr>
 <td><code>off</code></td>
-<td>Text shown after the title while off.</td>
+<td>The choice shown while off.</td>
 <td>No</td>
 <td>"OFF"</td>
 </tr>
@@ -1437,6 +1519,12 @@
 <tr>
 <td><code>requires</code></td>
 <td>Slot IDs that must be filled for the button to appear.</td>
+<td>No</td>
+<td>Empty</td>
+</tr>
+<tr>
+<td><code>requires_options</code></td>
+<td>Other option buttons that must be on certain choices for the button to appear. See <a href="#buttons-that-follow-other-buttons">Buttons that follow other buttons</a>.</td>
 <td>No</td>
 <td>Empty</td>
 </tr>
@@ -1461,7 +1549,7 @@
 </tbody>
 </table>
 <h3 id="option-buttons">Option buttons</h3>
-<p>A button with <code>options</code> shows the chosen option's name and steps to the next one on each click, wrapping round at the end. The first option is chosen until the player picks another, and the choice stays on the item even while a required slot is empty.</p>
+<p>A button with <code>options</code> steps through a list of choices, in either direction, wrapping round at both ends. The first option is chosen until the player picks another, and the choice stays on the item even while a required slot is empty.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">"toggles"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="p">{</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:crest"</span><span class="p">,</span>
@@ -1492,7 +1580,7 @@
 </tr>
 <tr>
 <td><code>name</code></td>
-<td>The text shown on the button while the option is chosen.</td>
+<td>The name of the choice.</td>
 <td>Yes</td>
 <td></td>
 </tr>
@@ -1502,9 +1590,35 @@
 <td>No</td>
 <td>Empty</td>
 </tr>
+<tr>
+<td><code>requires</code></td>
+<td>Slot IDs that must be filled for the option to be offered.</td>
+<td>No</td>
+<td>Empty</td>
+</tr>
+<tr>
+<td><code>swatch</code></td>
+<td>The color of the option's <a href="#buttons-that-follow-other-buttons">square</a>: <code>"#RRGGBB"</code>, or the ID of a color component on the item.</td>
+<td>No</td>
+<td>None</td>
+</tr>
 </tbody>
 </table>
+<p>While the chosen option is not available the first available one is used, and the choice comes back when its slot is filled again. An item that was never clicked, but already carries a choice in the button's <code>component</code>, keeps that choice.</p>
 <p>The button's own <code>functions</code> apply whenever the button is available, and <code>on</code>, <code>off</code> and <code>off_functions</code> are not used. With a <code>component</code>, the chosen option's ID is written to that text component, and the component goes back to the item's default when a required slot is emptied.</p>
+<h3 id="buttons-that-follow-other-buttons">Buttons that follow other buttons</h3>
+<p><code>requires_options</code> on a button maps another option button's ID to a list of its option IDs. The button is only there while every listed button is on one of those options.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:crest_metal"</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Metal"</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span><span class="nt">"requires_options"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"example:crest"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"horns"</span><span class="p">]</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span><span class="nt">"options"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"gold"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Gold"</span><span class="p">,</span><span class="w"> </span><span class="nt">"swatch"</span><span class="p">:</span><span class="w"> </span><span class="s2">"#E8C15A"</span><span class="w"> </span><span class="p">},</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"silver"</span><span class="p">,</span><span class="w"> </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Silver"</span><span class="p">,</span><span class="w"> </span><span class="nt">"swatch"</span><span class="p">:</span><span class="w"> </span><span class="s2">"#C9CDD3"</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="p">}</span>
+</code></pre></div>
+<p>An option button that depends on exactly one other button has no dial of its own. It is a small square on that button's icon, filled with the chosen option's <code>swatch</code>: clicking it steps to the next choice and right-clicking steps back. A dial holds up to two squares, and only a button with no <code>requires_options</code> of its own can carry them. Any other dependent button gets a normal dial.</p>
 <h2 id="color-pickers">Color pickers</h2>
 <table>
 <thead>
@@ -1547,26 +1661,26 @@
 <p>Customize files can use <code>argon:set_component</code>, <code>argon:copy_component</code>, <code>argon:item_id_to_component</code>, <code>argon:add_power</code>, <code>argon:attribute_modifier</code> and <code>argon:tooltip</code>. The capacity, number and custom value effects only work on <a href="../modules/">modules</a>, and a file that uses one in a slot is rejected with an error in the log.</p>
 <h2 id="reading-slots-in-a-power">Reading slots in a power</h2>
 <p>Powers added by <code>argon:add_power</code> need nothing else. For your own powers, two conditions check an item's slots and buttons:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:has_tech_slot_item"</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="nt">"tech_slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:core"</span><span class="p">,</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">"items"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:netherite_ingot"</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">  </span><span class="p">}</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:has_tech_slot_item"</span><span class="p">,</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="nt">"tech_slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:core"</span><span class="p">,</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nt">"items"</span><span class="p">:</span><span class="w"> </span><span class="s2">"minecraft:netherite_ingot"</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">  </span><span class="p">}</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="p">}</span>
 </code></pre></div>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:tech_toggle"</span><span class="p">,</span><span class="w"> </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span><span class="w"> </span><span class="nt">"toggle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:overdrive"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:tech_toggle"</span><span class="p">,</span><span class="w"> </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span><span class="w"> </span><span class="nt">"toggle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:overdrive"</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">}</span>
 </code></pre></div>
 <p>For an option button, add <code>option</code> to check which one is chosen:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:tech_toggle"</span><span class="p">,</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span>
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a><span class="w">    </span><span class="nt">"toggle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:crest"</span><span class="p">,</span>
-<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="nt">"option"</span><span class="p">:</span><span class="w"> </span><span class="s2">"wings"</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">  </span><span class="p">}</span>
-<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">"state"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">"enabling"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:tech_toggle"</span><span class="p">,</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="nt">"slot"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mainhand"</span><span class="p">,</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="nt">"toggle"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:crest"</span><span class="p">,</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nt">"option"</span><span class="p">:</span><span class="w"> </span><span class="s2">"wings"</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">  </span><span class="p">}</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="p">}</span>
 </code></pre></div>
 <p>See <a href="../../../reference/conditions/">Conditions</a> for every setting.</p>
 <h2 id="several-files-for-one-item">Several files for one item</h2>
@@ -1576,7 +1690,6 @@
 <li>A slot, button or color picker with the same <code>id</code> as an earlier one replaces it.</li>
 <li><code>replace: true</code> discards everything applied before that file.</li>
 </ul>
-<p>The tab shows three slots and three buttons at a time. With more than that, arrows appear, and the mouse wheel scrolls the slot column.</p>
 <h2 id="good-to-know">Good to know</h2>
 <ul>
 <li>Customization files reload with <code>/reload</code>. An item that already has parts in it picks up a changed file the next time something on it is changed at a Tech Table.</li>

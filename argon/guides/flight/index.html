@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://FSang18.github.io/Fsang18-s-Heroes-Addon-Wiki/argon/guides/flight/">
       
       
-        <link rel="prev" href="../armor-hiding/">
+        <link rel="prev" href="../stand-curios/">
       
       
         <link rel="next" href="../gravity/">
@@ -355,6 +355,8 @@
       
         
       
+        
+      
     
     
     
@@ -421,6 +423,34 @@
     
   
     Armor Hiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stand-curios/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor Stand Curios
   
 
     
@@ -589,6 +619,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#free-flight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Free flight">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#free-flight-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#free-flight-and-the-rest-of-the-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight and the rest of the game
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#landing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -626,6 +695,17 @@
     <span class="md-ellipsis">
       
         Animation states
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#previewing-flight-poses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Previewing flight poses
       
     </span>
   </a>
@@ -1134,6 +1214,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#free-flight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Free flight">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#free-flight-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight settings
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#free-flight-and-the-rest-of-the-game" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Free flight and the rest of the game
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#landing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1177,6 +1296,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#previewing-flight-poses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Previewing flight poses
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1199,6 +1329,7 @@
 
 <h1 id="controlled-flight">Controlled Flight</h1>
 <p><code>argon:controlled_flight</code> is a Palladium flight type with momentum, banking and a body that leans into its direction of travel. It is opt-in: <code>palladium:flight</code> and <code>argon:forced_flight</code> are untouched.</p>
+<p>A second type, <code>argon:free_flight</code>, adds free look on top of it: see <a href="#free-flight">Free flight</a>.</p>
 <p>Only the movement feel is new. Flying is still toggled, landed and started the way it is for <code>palladium:flight</code>, and the permitted speed still comes from <code>speed</code> and <code>sprint_speed</code>. That means <code>argon:flight_speed</code>, the flight speed dial and flight slowness all keep working, and the acceleration settings only decide how quickly the player reaches that speed.</p>
 <h2 id="using-it">Using it</h2>
 <p>Use it as the <code>flight_type</code> of a <code>palladium:flight</code> ability:</p>
@@ -1460,6 +1591,52 @@
 <p>Gravity only has the six axis directions, so with a heading that is not along an axis the turn uses the nearest one. A turn is skipped if the rotated hitbox would not fit.</p>
 <p>Gravity goes back to normal, with the same animated turn, when flight ends. The flight source has a lower priority than Wall Crawling's, and the server removes it if the player is no longer flying with this type.</p>
 <p>While gravity is bent, speed, input and view angles are all in the player's own frame, as the gravity framework does for everything else. The look direction the game reports is the world one, so the flight turns it into the player's frame before using it. The ground check for landing looks along the player's own down, and other players' lean is worked out in their own frame.</p>
+<h2 id="free-flight">Free flight</h2>
+<p><code>argon:free_flight</code> is a second flight type with every setting of controlled flight, plus free look while sprint flying. Use it as the <code>flight_type</code> of a <code>palladium:flight</code> ability, the same way:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:free_flight"</span><span class="p">,</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"natural"</span><span class="p">,</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mf">1.5</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="nt">"sprint_speed"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">}</span>
+</code></pre></div>
+<p>While sprint flying:</p>
+<ul>
+<li>There is no pitch limit. The mouse turns the view in its own tilted frame, so pushing past straight up carries on over the top into upside down flight, and the camera rolls to match.</li>
+<li>Forward and back follow the look, and jump and sneak move along the camera's up and down.</li>
+<li>Left and right roll instead of strafing. The roll waits for the key to be held and then builds up, so a tap does not tilt and double-tapping still does a barrel roll, which pushes towards the camera's side. The Free Flight Roll Left and Free Flight Roll Right keys (unbound by default) roll at once.</li>
+<li>When sprint flying ends, or on landing, the view eases upright. Apart from that it flies like controlled flight.</li>
+</ul>
+<p>The body follows the tilted view, so it goes over the top of loops and flies upside down with the camera. It still leans along the direction of travel, banking and barrel rolls are added on top, and the head stays facing where the player looks. <code>palladium.flight_pitch()</code> keeps head poses written for controlled flight working. In third person the framing offset turns with the camera roll. Other players see the tilt.</p>
+<h3 id="free-flight-settings">Free flight settings</h3>
+<p>These are on top of controlled flight's settings, and all are off by default.</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enable_auto_level</code></td>
+<td>The view slowly rolls upright while sprint flying when the mouse and roll keys are left alone. It does less the steeper the look.</td>
+</tr>
+<tr>
+<td><code>enable_flight_sim_controls</code></td>
+<td>Moving the mouse sideways rolls while sprint flying, and left and right turn instead of rolling.</td>
+</tr>
+<tr>
+<td><code>enable_orientation_hold</code></td>
+<td>Stopping sprint flying while rolled over keeps that orientation instead of rolling upright.</td>
+</tr>
+</tbody>
+</table>
+<p>With <code>enable_orientation_hold</code>, if sprint flying ends while the view is rolled 15 degrees or more, the player hovers with that up direction (snapped to straight up or down when within 30 degrees). The mouse turns around that up and stops at straight above and below it, left and right strafe, and jump and sneak move along it. It ends when sprint flying starts again, or on landing or stopping flight, when the view eases upright. The hitbox and eye position do not move.</p>
+<p>The <a href="#gravity-following">gravity following</a> settings are ignored, since free look already has no pitch limit.</p>
+<h3 id="free-flight-and-the-rest-of-the-game">Free flight and the rest of the game</h3>
+<p>While tilted, banking, <code>flight_speed_forward</code>, <code>flight_speed_sideways</code> and <code>flight_yaw_delta</code> are measured in the view's own frame, so they mean the same upside down as upright. Argon cloth capes behave relative to the tilted body: their gravity stays towards the feet, so they do not fall towards the head when upside down or whip when a loop flips the facing. While an orientation is held in a hover, capes instead use real gravity and drift towards the ground.</p>
+<p>Diving and landing still go by the world: looking steeply down is a dive however the view is rolled, and a loop low over the ground can start a landing.</p>
 <h2 id="landing">Landing</h2>
 <p>Controlled flight lands by itself when the player is dropping towards the ground, the way <code>palladium:flight</code> does, but the touchdown is now controlled. Landing starts when the player is dropping more than they are travelling sideways, within a few blocks of a surface (along their own down when gravity is turned), and not faster than <code>landing_speed_threshold</code>.</p>
 <table>
@@ -1558,6 +1735,75 @@
 </tbody>
 </table>
 <p>These sit alongside Palladium's own queries: <code>palladium.flight_phase()</code>, <code>flight_speed_forward</code>, <code>flight_speed_sideways</code>, <code>flight_yaw_delta</code>, <code>flight_roll</code> (the bank), <code>flight_pitch</code> (the lean) and <code>flight_propulsion_scale</code>. Nothing needs animations: the body leans, banks and rolls without any.</p>
+<h2 id="previewing-flight-poses">Previewing flight poses</h2>
+<p>A pack that lets players pick a flight pose in Palladium's customization menu can show the player in that pose there. Give the customization a preview file:</p>
+<p><code>assets/&lt;namespace&gt;/argon/preview_poses/&lt;customization path&gt;.json</code></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nt">"animation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.arms_forward"</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"head_pitch"</span><span class="p">:</span><span class="w"> </span><span class="mi">-35</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">"grid_rotation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">-25</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="nt">"grid_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.8</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">"preview_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.7</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nt">"item_animations"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">        </span><span class="nt">"example:war_hammer"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.hammer"</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Description</th>
+<th>Required</th>
+<th>Fallback</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>animation</code></td>
+<td>The player animation to loop.</td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td><code>head_pitch</code></td>
+<td>The head pitch the animation reads through <code>palladium.head_x_rotation()</code>.</td>
+<td>No</td>
+<td><code>0</code></td>
+</tr>
+<tr>
+<td><code>cape_pitch</code></td>
+<td>How far Argon cloth capes and skirts are tipped, in degrees, to match the pose.</td>
+<td>No</td>
+<td><code>80</code> plus <code>head_pitch</code></td>
+</tr>
+<tr>
+<td><code>grid_rotation</code></td>
+<td>Added to the rotation of the small preview in the list.</td>
+<td>No</td>
+<td><code>[0, 0, 0]</code></td>
+</tr>
+<tr>
+<td><code>grid_translation</code></td>
+<td>Added to the position of the small preview in the list.</td>
+<td>No</td>
+<td><code>[0, 0, 0]</code></td>
+</tr>
+<tr>
+<td><code>preview_translation</code></td>
+<td>Added to the position of the large preview.</td>
+<td>No</td>
+<td><code>[0, 0, 0]</code></td>
+</tr>
+<tr>
+<td><code>item_animations</code></td>
+<td>Item IDs mapped to animations used instead while that item is held in the main hand.</td>
+<td>No</td>
+<td>Empty</td>
+</tr>
+</tbody>
+</table>
+<p>In the preview, the flight queries read as steady forward flight: full forward speed and propulsion, with no sideways speed, turning or bank.</p>
 
 
 
