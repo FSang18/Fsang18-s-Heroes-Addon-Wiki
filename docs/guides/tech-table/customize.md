@@ -60,6 +60,15 @@ A gauntlet that takes a core and a dye chip.
 
 While a core is in the gauntlet, it gives the power in the main hand. A netherite core also adds attack damage. The Overdrive button appears once a core is in, and the Trim color picker appears once the chip is in.
 
+## On the screen
+
+Slots are on the left. Color pickers and buttons share a panel on the right, under a **Color** tab and a **Style** tab, and an item with no color to edit opens straight to Style.
+
+- The Style tab shows buttons as dials: an icon between two arrows. The icon is the item with that button's choice applied, and pointing at it names the button and the choice. The right arrow, or the icon, steps to the next choice and the left arrow steps back.
+- The panel shows five dials at a time and scrolls with the mouse wheel.
+- The slot column shows three slots at a time and scrolls when there are more.
+- The chestplate button in the top right corner shows or hides the armor the player is wearing in the preview, and is lit while armor is shown. It starts hidden and is remembered until the game closes. A worn piece in the same armor slot as the item being edited is left off.
+
 ## File settings
 
 | Key | Description | Required | Fallback |
@@ -88,18 +97,19 @@ While a core is in the gauntlet, it gives the power in the main hand. A netherit
 | Key | Description | Required | Fallback |
 |---|---|---|---|
 | `id` | A unique name for the button. | Yes | |
-| `title` | The button's label. | Yes | |
-| `on` | Text shown after the title while on. | No | "ON" |
-| `off` | Text shown after the title while off. | No | "OFF" |
+| `title` | The button's name. | Yes | |
+| `on` | The choice shown while on. | No | "ON" |
+| `off` | The choice shown while off. | No | "OFF" |
 | `component` | A data component to store the button's state in, so models and render layers can read it. An on and off button needs a true or false component, an option button a text component. | No | Stored by Argon |
 | `requires` | Slot IDs that must be filled for the button to appear. | No | Empty |
+| `requires_options` | Other option buttons that must be on certain choices for the button to appear. See [Buttons that follow other buttons](#buttons-that-follow-other-buttons). | No | Empty |
 | `functions` | Functions active while the button is on. | No | Empty |
 | `off_functions` | Functions active while the button is off. | No | Empty |
 | `options` | A list of choices that turns this into an [option button](#option-buttons). | No | Empty |
 
 ### Option buttons
 
-A button with `options` shows the chosen option's name and steps to the next one on each click, wrapping round at the end. The first option is chosen until the player picks another, and the choice stays on the item even while a required slot is empty.
+A button with `options` steps through a list of choices, in either direction, wrapping round at both ends. The first option is chosen until the player picks another, and the choice stays on the item even while a required slot is empty.
 
 ```json
 "toggles": [
@@ -118,10 +128,32 @@ A button with `options` shows the chosen option's name and steps to the next one
 | Key | Description | Required | Fallback |
 |---|---|---|---|
 | `id` | A name for the option, unique within the button. | Yes | |
-| `name` | The text shown on the button while the option is chosen. | Yes | |
+| `name` | The name of the choice. | Yes | |
 | `functions` | Functions active while the option is chosen. | No | Empty |
+| `requires` | Slot IDs that must be filled for the option to be offered. | No | Empty |
+| `swatch` | The color of the option's [square](#buttons-that-follow-other-buttons): `"#RRGGBB"`, or the ID of a color component on the item. | No | None |
+
+While the chosen option is not available the first available one is used, and the choice comes back when its slot is filled again. An item that was never clicked, but already carries a choice in the button's `component`, keeps that choice.
 
 The button's own `functions` apply whenever the button is available, and `on`, `off` and `off_functions` are not used. With a `component`, the chosen option's ID is written to that text component, and the component goes back to the item's default when a required slot is emptied.
+
+### Buttons that follow other buttons
+
+`requires_options` on a button maps another option button's ID to a list of its option IDs. The button is only there while every listed button is on one of those options.
+
+```json
+{
+  "id": "example:crest_metal",
+  "title": "Metal",
+  "requires_options": { "example:crest": ["horns"] },
+  "options": [
+    { "id": "gold", "name": "Gold", "swatch": "#E8C15A" },
+    { "id": "silver", "name": "Silver", "swatch": "#C9CDD3" }
+  ]
+}
+```
+
+An option button that depends on exactly one other button has no dial of its own. It is a small square on that button's icon, filled with the chosen option's `swatch`: clicking it steps to the next choice and right-clicking steps back. A dial holds up to two squares, and only a button with no `requires_options` of its own can carry them. Any other dependent button gets a normal dial.
 
 ## Color pickers
 
@@ -179,8 +211,6 @@ Files that match the same item are **merged**, so an add-on can give another pac
 - Files are applied in order of `priority`, then by file name.
 - A slot, button or color picker with the same `id` as an earlier one replaces it.
 - `replace: true` discards everything applied before that file.
-
-The tab shows three slots and three buttons at a time. With more than that, arrows appear, and the mouse wheel scrolls the slot column.
 
 ## Good to know
 

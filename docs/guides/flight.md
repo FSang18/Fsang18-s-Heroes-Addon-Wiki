@@ -1,12 +1,14 @@
 ---
 title: Controlled Flight
 menu_title: Controlled Flight
-blurb: Momentum, banking and a body that leans into its direction of travel.
+blurb: Momentum, banking, a body that leans into its flight, and free flight with no pitch limit.
 ---
 
 # Controlled Flight
 
 `argon:controlled_flight` is a Palladium flight type with momentum, banking and a body that leans into its direction of travel. It is opt-in: `palladium:flight` and `argon:forced_flight` are untouched.
+
+A second type, `argon:free_flight`, adds free look on top of it: see [Free flight](#free-flight).
 
 Only the movement feel is new. Flying is still toggled, landed and started the way it is for `palladium:flight`, and the permitted speed still comes from `speed` and `sprint_speed`. That means `argon:flight_speed`, the flight speed dial and flight slowness all keep working, and the acceleration settings only decide how quickly the player reaches that speed.
 
@@ -135,6 +137,48 @@ Gravity goes back to normal, with the same animated turn, when flight ends. The 
 
 While gravity is bent, speed, input and view angles are all in the player's own frame, as the gravity framework does for everything else. The look direction the game reports is the world one, so the flight turns it into the player's frame before using it. The ground check for landing looks along the player's own down, and other players' lean is worked out in their own frame.
 
+## Free flight
+
+`argon:free_flight` is a second flight type with every setting of controlled flight, plus free look while sprint flying. Use it as the `flight_type` of a `palladium:flight` ability, the same way:
+
+```json
+{
+    "type": "argon:free_flight",
+    "profile": "natural",
+    "speed": 1.5,
+    "sprint_speed": 3
+}
+```
+
+While sprint flying:
+
+- There is no pitch limit. The mouse turns the view in its own tilted frame, so pushing past straight up carries on over the top into upside down flight, and the camera rolls to match.
+- Forward and back follow the look, and jump and sneak move along the camera's up and down.
+- Left and right roll instead of strafing. The roll waits for the key to be held and then builds up, so a tap does not tilt and double-tapping still does a barrel roll, which pushes towards the camera's side. The Free Flight Roll Left and Free Flight Roll Right keys (unbound by default) roll at once.
+- When sprint flying ends, or on landing, the view eases upright. Apart from that it flies like controlled flight.
+
+The body follows the tilted view, so it goes over the top of loops and flies upside down with the camera. It still leans along the direction of travel, banking and barrel rolls are added on top, and the head stays facing where the player looks. `palladium.flight_pitch()` keeps head poses written for controlled flight working. In third person the framing offset turns with the camera roll. Other players see the tilt.
+
+### Free flight settings
+
+These are on top of controlled flight's settings, and all are off by default.
+
+| Property | What it does |
+|---|---|
+| `enable_auto_level` | The view slowly rolls upright while sprint flying when the mouse and roll keys are left alone. It does less the steeper the look. |
+| `enable_flight_sim_controls` | Moving the mouse sideways rolls while sprint flying, and left and right turn instead of rolling. |
+| `enable_orientation_hold` | Stopping sprint flying while rolled over keeps that orientation instead of rolling upright. |
+
+With `enable_orientation_hold`, if sprint flying ends while the view is rolled 15 degrees or more, the player hovers with that up direction (snapped to straight up or down when within 30 degrees). The mouse turns around that up and stops at straight above and below it, left and right strafe, and jump and sneak move along it. It ends when sprint flying starts again, or on landing or stopping flight, when the view eases upright. The hitbox and eye position do not move.
+
+The [gravity following](#gravity-following) settings are ignored, since free look already has no pitch limit.
+
+### Free flight and the rest of the game
+
+While tilted, banking, `flight_speed_forward`, `flight_speed_sideways` and `flight_yaw_delta` are measured in the view's own frame, so they mean the same upside down as upright. Argon cloth capes behave relative to the tilted body: their gravity stays towards the feet, so they do not fall towards the head when upside down or whip when a loop flips the facing. While an orientation is held in a hover, capes instead use real gravity and drift towards the ground.
+
+Diving and landing still go by the world: looking steeply down is a dive however the view is rolled, and a loop low over the ground can start a landing.
+
 ## Landing
 
 Controlled flight lands by itself when the player is dropping towards the ground, the way `palladium:flight` does, but the touchdown is now controlled. Landing starts when the player is dropping more than they are travelling sideways, within a few blocks of a surface (along their own down when gravity is turned), and not faster than `landing_speed_threshold`.
@@ -181,3 +225,34 @@ The handler works out a state for every flying player on each client, so animati
 | `argon.flight_roll_progress()` | 0 to 1 through a barrel roll |
 
 These sit alongside Palladium's own queries: `palladium.flight_phase()`, `flight_speed_forward`, `flight_speed_sideways`, `flight_yaw_delta`, `flight_roll` (the bank), `flight_pitch` (the lean) and `flight_propulsion_scale`. Nothing needs animations: the body leans, banks and rolls without any.
+
+## Previewing flight poses
+
+A pack that lets players pick a flight pose in Palladium's customization menu can show the player in that pose there. Give the customization a preview file:
+
+`assets/<namespace>/argon/preview_poses/<customization path>.json`
+
+```json
+{
+    "animation": "example:flight_pose.arms_forward",
+    "head_pitch": -35,
+    "grid_rotation": [0, -25, 0],
+    "grid_translation": [0, -0.8, 0],
+    "preview_translation": [0, -0.7, 0],
+    "item_animations": {
+        "example:war_hammer": "example:flight_pose.hammer"
+    }
+}
+```
+
+| Key | Description | Required | Fallback |
+|---|---|---|---|
+| `animation` | The player animation to loop. | Yes | |
+| `head_pitch` | The head pitch the animation reads through `palladium.head_x_rotation()`. | No | `0` |
+| `cape_pitch` | How far Argon cloth capes and skirts are tipped, in degrees, to match the pose. | No | `80` plus `head_pitch` |
+| `grid_rotation` | Added to the rotation of the small preview in the list. | No | `[0, 0, 0]` |
+| `grid_translation` | Added to the position of the small preview in the list. | No | `[0, 0, 0]` |
+| `preview_translation` | Added to the position of the large preview. | No | `[0, 0, 0]` |
+| `item_animations` | Item IDs mapped to animations used instead while that item is held in the main hand. | No | Empty |
+
+In the preview, the flight queries read as steady forward flight: full forward speed and propulsion, with no sideways speed, turning or bank.

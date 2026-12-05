@@ -12,7 +12,7 @@ Argon is a library mod for [Palladium](https://docs-preview.threetag.net/docs/in
 - The Palladium mod. Argon needs it and does nothing without it.
 - The Argon mod file, placed in the `mods` folder next to Palladium.
 
-Argon 1.1.6 is built for Palladium Preview `474cd42`. Update Argon whenever you update to that preview or a newer one, since Argon 1.1.2 doesn't work with it.
+Argon 1.1.33 is built for Palladium Preview `474cd42`. Update Argon whenever you update to that preview or a newer one, since Argon 1.1.2 doesn't work with it.
 
 ## Using Argon in a power
 

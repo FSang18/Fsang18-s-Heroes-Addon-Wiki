@@ -12,7 +12,7 @@ hide:
 
 <p class="home-tag">A library mod for Palladium on Minecraft 26.1.2</p>
 
-<p class="home-tag">Covers Argon 1.1.6</p>
+<p class="home-tag">Covers Argon 1.1.33</p>
 
 <p class="home-blurb">Argon helps pack developers increase what they can make. It adds abilities, conditions, render types and whole systems to Palladium, so advanced powers can be built in plain JSON without writing any Java.</p>
 
@@ -25,9 +25,10 @@ hide:
 - **Abilities.** Energy beams (charged, cone shaped and bouncing), area bursts, ground zones, wards, domes, damage scaling and reduction, cooldown control, dispelling, cloning, possession, telekinesis, grappling, web swinging, teleporting, time control and more.
 - **Conditions.** Nearby entities, biome, height, sky access, health and more.
 - **Effects.** Bleeding, burning, freezing, shock, fear, pacified, power dampening and a few others.
-- **Movement.** Controlled flight with momentum and banking, directional gravity, wall crawling, charged takeoffs, and carrying entities or blocks.
+- **Movement.** Controlled flight with momentum and banking, free flight with no pitch limit, directional gravity, wall crawling, charged takeoffs, and carrying entities or blocks.
 - **Ability bar.** A ready made bar with presets and crouch variants, so a power can have more abilities than keys.
 - **Workstations.** A Tech Table for crafting, modifying and customizing suit modules and accessories, a DNA transfer machine and a Chemical Synthesizer.
+- **Armor stands.** Armor stands and suit stands hold Curios items such as capes and jackets.
 - **Built in documentation.** Every ability and condition documents its own options in Palladium's documentation.
 
 Argon only holds features that are not part of Palladium. Anything added to Palladium itself stays there.

@@ -19,7 +19,9 @@ All are in the Controls screen under the **Argon** category.
 |---|---|
 | Previous Ability Bar Preset | Switches an `argon:ability_bar` to its previous preset. |
 | Next Ability Bar Preset | Switches an `argon:ability_bar` to its next preset. |
-| Takeoff | Starts a charged takeoff for the `argon:charged_takeoff` ability. |
+| Takeoff | Starts a charged takeoff for the `argon:charged_takeoff` ability. Unbound by default. |
+| Free Flight Roll Left | Rolls left while sprint flying with [free flight](../guides/flight.md#free-flight). Unbound by default. |
+| Free Flight Roll Right | Rolls right while sprint flying with free flight. Unbound by default. |
 
 ## Damage types
 
