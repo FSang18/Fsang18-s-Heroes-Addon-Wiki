@@ -737,6 +737,51 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Hammers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hammer-enchantments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hammer enchantments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enchantments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enchantments
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Enchantments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concussion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concussion
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
     </ul>
@@ -789,6 +834,51 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Hammers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hammer-enchantments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hammer enchantments
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enchantments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enchantments
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Enchantments">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#concussion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Concussion
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -845,6 +935,72 @@
 <li>A hit applies the <a href="../effects/">Stagger</a> effect, which slows the target. Creatures in the <code>argon:stagger_immune</code> tag ignore it, and <code>argon:stagger_reduced</code> creatures are slowed less.</li>
 <li>Add a pack's hammers to the <code>argon:hammers</code> item tag so the hammer enchantments can go on them.</li>
 </ul>
+<h3 id="hammer-enchantments">Hammer enchantments</h3>
+<p>Argon adds <code>argon:hammers</code> to the vanilla melee weapon, durability and mining enchantment tags. Only items in that tag get the enchantments below, so a hammer made with the item type or the data component still needs to be in the tag.</p>
+<table>
+<thead>
+<tr>
+<th>Enchantment</th>
+<th>Why it applies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sharpness, Smite, Bane of Arthropods</td>
+<td>Hammers are in <code>minecraft:enchantable/melee_weapon</code>, which vanilla counts as a sharp weapon.</td>
+</tr>
+<tr>
+<td>Fire Aspect, Knockback, Looting</td>
+<td>Also from <code>minecraft:enchantable/melee_weapon</code>.</td>
+</tr>
+<tr>
+<td>Unbreaking, Mending</td>
+<td>Hammers are in <code>minecraft:enchantable/durability</code>.</td>
+</tr>
+<tr>
+<td>Curse of Vanishing</td>
+<td>Vanilla allows it on everything in the durability tag.</td>
+</tr>
+<tr>
+<td>Efficiency</td>
+<td>Hammers are in <code>minecraft:enchantable/mining</code>.</td>
+</tr>
+<tr>
+<td><a href="#concussion">Concussion</a></td>
+<td>Argon's own enchantment, which supports <code>#argon:hammers</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Hammers can't take Fortune or Silk Touch, since those need a pickaxe, axe, shovel or hoe. Sweeping Edge is for swords only, and the mace and spear enchantments (Density, Breach, Wind Burst, Lunge) don't apply either. A pack that wants one of these on its hammers can add <code>argon:hammers</code> to the matching <code>minecraft:enchantable/*</code> tag.</p>
+<p>Anvils and enchanted books work on any hammer in the tag. The enchanting table also needs the hammer's tool material to have enchantability above 0.</p>
+<h2 id="enchantments">Enchantments</h2>
+<p>Argon adds two enchantments.</p>
+<table>
+<thead>
+<tr>
+<th>Enchantment</th>
+<th>ID</th>
+<th>Max level</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concussion</td>
+<td><code>argon:concussion</code></td>
+<td>III</td>
+<td>Makes the <a href="../effects/">Stagger</a> a hammer hit applies last 3 ticks longer per level. Works on items in <code>argon:hammers</code>, in the main hand. Hammers whose stagger has <code>supports_concussion</code> set to false ignore it. It's in the non-treasure enchantment tag, so the enchanting table, villager trades and random loot can offer it.</td>
+</tr>
+<tr>
+<td>Locked</td>
+<td><code>argon:locked_slot</code></td>
+<td>I</td>
+<td>Not one to apply yourself. The <a href="../../reference/abilities/#argonlock_slots">Lock Slots</a> ability puts it on an item to mark the slot as locked, hides the enchantment list and removes the glint, and takes it off again when the slot unlocks. Nothing supports it, so it can't be enchanted or found in loot.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="concussion">Concussion</h3>
+<p>Concussion has a cost range of 5 to 25 at level I and 10 more per level above that, weight 2 and an anvil cost of 4.</p>
 
 
 
