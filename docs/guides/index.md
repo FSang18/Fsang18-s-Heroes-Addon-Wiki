@@ -17,4 +17,5 @@ Longer explanations of the bigger systems in Argon. For single abilities and con
 <a class="home-card hc-guide" href="armor-hiding/" style="--c:#38bdf8"><span class="home-ico"></span><b>Armor Hiding</b><span>Let a render layer such as a jacket cover the armor beneath it.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-guide" href="stand-curios/" style="--c:#c084fc"><span class="home-ico"></span><b>Curios on Armor Stands</b><span>Armor stands and suit stands hold capes, jackets and other Curios items.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-guide" href="recipe-datagen/" style="--c:#fb923c"><span class="home-ico"></span><b>Recipe Datagen</b><span>Generate Tech Table and Chemical Synthesizer recipes from Java.</span><i class="home-go">&rarr;</i></a>
+<a class="home-card hc-guide" href="structure-rooms/" style="--c:#34d399"><span class="home-ico"></span><b>Structure Rooms and Loot</b><span>Add your own rooms to trial chambers and other structures, and swap loot drops, all from JSON.</span><i class="home-go">&rarr;</i></a>
 </div>

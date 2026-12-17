@@ -51,3 +51,24 @@ Makes one `argon:tech_table`.
 | Iron Ingot | Iron Ingot | Iron Ingot |
 
 Makes one `argon:chemical_synthesizer`.
+
+## Alarm blocks for mod devs
+
+Added in Argon 1.2.0. `net.argon.mod.block.alarm.AlarmBlock` is a base class for a block that plays a sound while it has a redstone signal. Extend it and pass the sound, how often to repeat it and the volume:
+
+```java
+public class SirenBlock extends AlarmBlock {
+    public SirenBlock(Properties properties) {
+        super(properties, () -> MySounds.SIREN, 40, 2.0F);
+    }
+}
+```
+
+| Parameter | Description |
+|---|---|
+| `sound` | A supplier of the sound event's holder. |
+| `repeatTicks` | Ticks between plays while powered. `0` or less plays it once when powered. |
+| `volume` | The sound's volume. |
+
+The block has a `lit` block state that is true while it's powered, so models can light up. `AlarmBlock.light(state, level)` returns the light level for a lit block and 0 otherwise, for use in `Properties.lightLevel`. Override `sound(level, pos)` to play something other than a single sound.
+

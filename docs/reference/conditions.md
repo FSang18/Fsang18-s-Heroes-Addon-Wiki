@@ -6,7 +6,7 @@ title: Conditions
 
 <p class="argon-intro">Conditions are checks that return true or false. They are used in ability states, targets, visibility rules and anywhere else a condition is accepted. Every condition that comes with Argon is listed below.</p>
 
-<p class="argon-count">62 listed &middot; Argon 1.1.33</p>
+<p class="argon-count">64 listed &middot; Argon 1.2.3</p>
 
 ### Ability Bar Active {#argonability_bar_active}
 
@@ -420,6 +420,28 @@ title: Conditions
     ```json
     {
       "type": "argon:falling"
+    }
+    ```
+
+---
+
+### Flight Speed Adjusting {#argonflight_speed_adjusting}
+
+<div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:flight_speed_adjusting</code></div>
+
+<div class="argon-desc">True for a short time after the referenced argon:flight_speed_adjuster dial was changed, so it follows the player actively scrolling the flight speed. The condition has to be checked every tick (for example by an animation controller) to notice the change.</div>
+
+=== "Settings"
+
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The flight speed adjuster ability whose dial to watch.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>direction</code></td><td>String</td><td>increase, decrease or any: which change counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">increase</td></tr><tr><td><code>within</code></td><td>Integer,<br>Time String (&quot;40s&quot;, &quot;2m&quot;, etc.)</td><td>How long after the last matching change this stays true.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">20</td></tr><tr><td><code>step</code></td><td>Integer</td><td>A change only counts when the dial crosses a multiple of this value, for example 10 to react once per 10 points instead of on every scroll.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">1</td></tr></tbody></table></div>
+
+=== "Example"
+
+    ```json
+    {
+      "type": "argon:flight_speed_adjusting",
+      "ability": "example:power#flight_speed_adjuster",
+      "step": 10
     }
     ```
 
@@ -1163,6 +1185,27 @@ title: Conditions
     ```json
     {
       "type": "argon:sky_access"
+    }
+    ```
+
+---
+
+### Takeoff Charging {#argontakeoff_charging}
+
+<div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:takeoff_charging</code></div>
+
+<div class="argon-desc">True while the entity is holding the Takeoff key and charging an "argon:charged_takeoff". Use it to play a wind-up animation.</div>
+
+=== "Settings"
+
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>min</code></td><td>Double</td><td>The charge, from 0 to 1, that has to be exceeded.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0.0</td></tr><tr><td><code>grace</code></td><td>Integer,<br>Time String (&quot;40s&quot;, &quot;2m&quot;, etc.)</td><td>How long the condition stays true after the charge ended, so a client that stops charging before the launch arrives does not flicker.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0</td></tr></tbody></table></div>
+
+=== "Example"
+
+    ```json
+    {
+      "type": "argon:takeoff_charging",
+      "grace": 10
     }
     ```
 
