@@ -355,6 +355,8 @@
       
         
       
+        
+      
     
     
     
@@ -657,6 +659,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#alarm-blocks-for-mod-devs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alarm blocks for mod devs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -850,6 +863,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#alarm-blocks-for-mod-devs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alarm blocks for mod devs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -978,6 +1002,37 @@
 </tbody>
 </table>
 <p>Makes one <code>argon:chemical_synthesizer</code>.</p>
+<h2 id="alarm-blocks-for-mod-devs">Alarm blocks for mod devs</h2>
+<p>Added in Argon 1.2.0. <code>net.argon.mod.block.alarm.AlarmBlock</code> is a base class for a block that plays a sound while it has a redstone signal. Extend it and pass the sound, how often to repeat it and the volume:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">SirenBlock</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">AlarmBlock</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="nf">SirenBlock</span><span class="p">(</span><span class="n">Properties</span><span class="w"> </span><span class="n">properties</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">        </span><span class="kd">super</span><span class="p">(</span><span class="n">properties</span><span class="p">,</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">MySounds</span><span class="p">.</span><span class="na">SIREN</span><span class="p">,</span><span class="w"> </span><span class="mi">40</span><span class="p">,</span><span class="w"> </span><span class="mf">2.0F</span><span class="p">);</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sound</code></td>
+<td>A supplier of the sound event's holder.</td>
+</tr>
+<tr>
+<td><code>repeatTicks</code></td>
+<td>Ticks between plays while powered. <code>0</code> or less plays it once when powered.</td>
+</tr>
+<tr>
+<td><code>volume</code></td>
+<td>The sound's volume.</td>
+</tr>
+</tbody>
+</table>
+<p>The block has a <code>lit</code> block state that is true while it's powered, so models can light up. <code>AlarmBlock.light(state, level)</code> returns the light level for a lit block and 0 otherwise, for use in <code>Properties.lightLevel</code>. Override <code>sound(level, pos)</code> to play something other than a single sound.</p>
 
 
 
