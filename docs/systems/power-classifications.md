@@ -1,10 +1,11 @@
 ---
 title: "Power Classifications"
+unlisted: true
 ---
 
 # Power Classifications
 
-Every power on this wiki is tagged with one or more **power classifications**. They show up as the colored pills in the *Power classification* row of each power's overview card. This page explains what each one means.
+Every Ranger on this wiki is tagged with one or more **power classifications**. They show up as the colored pills in the *Power classification* row of each Ranger's overview card. This page explains what each one means.
 
 !!! tip "How to read them"
     A power can have several classifications. A classification describes what the power is *mainly good at*, not everything it can do.

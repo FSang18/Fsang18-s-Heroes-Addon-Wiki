@@ -1,19 +1,15 @@
 name: Publish wiki
-
 on:
   push:
-    branches: [main, "26.1"]
+    branches: [ mighty-morphin ]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: pages
   cancel-in-progress: false
-
 jobs:
-  deploy:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,23 +20,12 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt mike
-      - name: Build the menu from the files
-        run: python tools/make_nav.py
-      - name: Git identity
-        run: |
+      - run: python tools/make_nav.py
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - name: Publish version 1.20.1
-        if: github.ref_name == 'main'
-        run: |
-          mike deploy --push 1.20.1
-          mike set-default --push 1.20.1
+      - name: Publish Mighty Morphin'
+        run: mike deploy --push --title "Mighty Morphin'" mighty-morphin
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          EDIT_URI: edit/main/docs/
-      - name: Publish 26.1 (unreleased)
-        if: github.ref_name == '26.1'
-        run: mike deploy --push --title "26.1 (Unreleased)" 26.1
-        env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          EDIT_URI: edit/26.1/docs/
+          EDIT_URI: edit/mighty-morphin/docs/

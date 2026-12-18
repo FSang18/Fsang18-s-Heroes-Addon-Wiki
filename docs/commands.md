@@ -2,14 +2,23 @@
 title: "Commands"
 ---
 
-# Commands List
+# Commands
 
-Below is a list of all relevant commands for the addonpack.
+**Commands marked with OP need cheats enabled or operator rights.**
 
-**Note, not all of these commands are accessible without cheats enabled / Operator rights.**
+## Progress (OP)
 
-## **Superpower Commands:**
+**/argon grant @ fsang_rangers:ranger_mm_red exp 500**
 
-**/superpower add fsang:powername @**
+* Gives EXP to a player's Ranger. Replace @ with the player and "red" with the color you want.
+* Swap "exp" for "levels" or "skill_points" to give those instead.
 
-* This command can be used to add powers to any player. Just replace the @ with the name of the player.
+## White Light (OP)
+
+**/whitelight complete courage @**
+
+* Finishes one of the [Trials of Goodness](world/path-of-the-white-light.md) for a player. The options are courage, compassion, sacrifice, restraint and responsibility, or "all" for all five.
+
+**/whitelight complete renew @**
+
+* Finishes the player's current Renew task.

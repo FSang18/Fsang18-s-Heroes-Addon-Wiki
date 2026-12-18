@@ -170,7 +170,7 @@
 }
 
 /* which icon for which entry in the 26.1 menu (1 = Home, 2 = Installation, ... in menu order) */
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(1) { --nav-img: url("../uploads/2703a3f0b163b13baac62a9fe5115772/logo_big.png"); --nav-bg: transparent; } /* Home - FH logo */
+.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(1) { --nav-img: url("../uploads/morphers/silver_red.png"); --nav-bg: transparent; } /* Home - FH logo */
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(2) { --nav-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z'/%3E%3C/svg%3E"); } /* Installation */
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) { --nav-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 19V7H4v12zm0-16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-7 14v-2h5v2zm-3.42-4L5.57 9H8.4l3.3 3.3c.39.39.39 1.03 0 1.42L8.42 17H5.59z'/%3E%3C/svg%3E"); } /* Commands */
 .md-nav--primary > .md-nav__list > .md-nav__item:nth-child(4) { --nav-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 2v11h3v9l7-12h-4l4-8z'/%3E%3C/svg%3E"); } /* Powers */
