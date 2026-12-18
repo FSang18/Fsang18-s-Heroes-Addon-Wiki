@@ -50,4 +50,4 @@ Flood the surrounding area with conflicting Pheromones, disrupting nearby entiti
 
 Relevant Information
 * This power is based off of Jessica Drew, a.k.a Spider-Woman.
-* This is one of the only Arachnids without a spider-sense.
+* This is one of the only Arachnids variants without a spider-sense.
