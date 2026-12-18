@@ -17,6 +17,7 @@ Using your enhanced strength, and with empty main/off hands, carry the target in
 Using your enhanced strength, and with empty main / off hands, brace yourself to block incoming damage. Hold to guard for up to 10 seconds. Blocks damage until 10 is absorbed, then your guard breaks for 3 seconds.
 * Silk-Sense:
 Detect any danger within 28 blocks of you. Additionally, players that deal damage to you will trigger your Silk-Sense for up to 10 seconds after they hit you. (The direction the danger is coming from will be represented by the angle of the color displayed on your screen.) If 8 or more dangers are detected at once, your Silk-Sense is overwhelmed: your screen shakes slightly and your aim with Silk Shot, Silk Lash and Ceiling Snare drops to about 70%.
+
 Arachnid Movement
 (Enhanced mobility for getting around quickly and climbing anything.)
 * Arachnid Dodge:
@@ -25,6 +26,7 @@ Using your enhanced mobility, dodge in the direction you are moving to avoid inc
 Crouch when sprinting to slide, knocking back entities in your path. You can also do a double jump by pressing the jump key while in the air.
 * Arachnid Adhesion:
 By enhancing the inter-atomic attractive forces between your skin and a surface, sharply increase friction to stick to /climb on any surface. Wall Crawling can be toggled on/off with ] key. ( ] is the default}
+
 Web Abilities
 * Silk Armor: Wrap your body in tightly woven layers of Organic Silk. For 12 seconds: +7 armor, +3 armor toughness and 20% less projectile damage.
 * Silk Shot: Fire a thin strand of Organic Silk toward your target, dealing minor damage while heavily slowing their movement. Reaches 18 blocks. The target gets Slowness IV for 4 seconds and can't sprint for a moment.
