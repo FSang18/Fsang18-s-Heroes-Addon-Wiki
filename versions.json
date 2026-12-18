@@ -1,5 +1,10 @@
 [
   {
+    "version": "mighty-morphin",
+    "title": "Mighty Morphin'",
+    "aliases": []
+  },
+  {
     "version": "argon",
     "title": "Argon",
     "aliases": []
