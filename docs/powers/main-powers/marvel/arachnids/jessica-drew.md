@@ -18,6 +18,7 @@ Using your enhanced strength, and with empty main/off hands, carry the target in
 Using your enhanced reflexes, hold to guard against incoming attacks. Taking too much damage while guarding will break your guard.
 * Arachnid Hearing:
 Your heightened senses let you pick up the sounds of threats around you. Reveal where hostile and player sounds are coming from within 24 blocks of you.
+
 Arachnid Movement
 (Enhanced mobility for getting around quickly and climbing anything)
 * Arachnid Adhesion:
@@ -28,6 +29,7 @@ Crouch when sprinting to slide, knocking back entities in your path. You can als
 Using your enhanced mobility, dodge in the direction you are moving to avoid incoming damage.
 * Arachnid Glide:
 Spread the glider webbing between your arms and body to glide. Jump while falling to start gliding, then steer with your look direction. You hold a spread-armed pose while gliding.
+
 Venom
 (Guard against incoming damage and strike back with Venom energy)
 * Venom Blast:
@@ -36,6 +38,7 @@ Project a concentrated Venom Blast of Bioelectric energy toward the target, deal
 Rapidly release five lower-powered Venom Blasts toward where you are aiming, trading individual power for sustained ranged pressure. Each shot deals reduced damage and applies a little Shock.
 * Venom Fan:
 Spread your Bioelectric energy across a wide area in front of you, damaging and shocking every target within 10 blocks in an 80 degree spread cone and staggering them slightly. Less damage than Venom Blast, but a reliable short-range crowd-control option.
+
 Pheromones
 (Smell comes in handy)
 * Pheromone Repulsion
