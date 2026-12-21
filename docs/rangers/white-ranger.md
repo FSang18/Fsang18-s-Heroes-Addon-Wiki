@@ -245,7 +245,7 @@ Guard for a second and counter whoever hits you in melee. If the hit lands right
 
 </div>
 
-Let go of Saba. It flies at up to 3 nearby enemies, slashes and beams them for about 5 seconds, then comes back to you.
+Let go of Saba. It flies at up to 3 nearby enemies (4 once your [bond](#saba-bond) reaches Partners), slashes and beams them for about 5 seconds, then comes back to you.
 
 <div class="chips"><span class="chip">Slashes <b>75% weapon</b></span><span class="chip">Beams <b>6</b></span><span class="chip">Range <b>16 blocks</b></span><span class="chip">Cooldown <b>22s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
 
@@ -308,12 +308,12 @@ Saba talks. While you're morphed as the White Ranger and have Saba anywhere in y
 | Any advice? | A tip about fighting as the White Ranger |
 | Tell me a story | One of Saba's 10 stories |
 | I have a question | A list of questions you can ask Saba |
-| How are we doing? | What you've done together: how many enemies you've beaten, your toughest fight and how long you've been partners |
+| How are we doing? | Your bond with Saba, and what you've done together: how many enemies you've beaten, your toughest fight and how long you've been partners |
 | What about ...? | Shows up if you were looking at a mob when you pressed J. Saba tells you how many of them you've beaten and how to fight them, using only abilities you've unlocked |
 | How's our mission? | A hint for the mission Zordon gave you |
 | Quiet for a while | Saba stops talking for 10 minutes. It still warns you about anything urgent |
 
-Some stories are locked at first. They open once you've beaten 25 or 100 enemies together, reached White level 10, or been partners for 7 days. A locked story tells you what it's waiting for.
+Some stories are locked at first. Three of them open as your [bond](#saba-bond) grows, and one opens at White level 10. A locked story tells you what it's waiting for.
 
 Saba also talks on its own. It comments on the fight, on other Rangers nearby, on the Dragon's Anthem, on beating something tougher than ever before, and on holidays.
 
@@ -322,7 +322,30 @@ Saba also talks on its own. It comments on the fight, on other Rangers nearby, o
 While Saba is out fighting on its own with [Saba's Autonomous Assault](#saba), the J key gives it orders instead:
 
 - **J while looking at an enemy:** Saba goes after that enemy. A gold ring shows who it's after. This doesn't use up one of its 3 targets.
-- **Crouch + J:** Saba comes back and circles you. It blocks the next melee hit aimed at you and then goes after whoever threw it.
+- **Crouch + J:** Saba comes back and circles you. It blocks the next melee hit aimed at you (the next 2 once your bond is Trusted) and then goes after whoever threw it.
+
+### Saba's bond { #saba-bond }
+
+The more you fight alongside Saba, the closer you get. You can check your bond any time under **How are we doing?**.
+
+| Level | Bond points | What changes |
+| --- | --- | --- |
+| Wary | 0 | Where everyone starts |
+| Familiar | 100 | Saba greets you by name and opens up about Rita |
+| Trusted | 300 | Guarding blocks 2 hits instead of 1, and Saba tells you what came before you |
+| Partners | 700 | Autonomous Assault goes after 4 enemies instead of 3, and Saba tells you about Zedd |
+| Kindred | 1,500 | Once every 20 minutes, Saba takes a hit that would have killed you, leaving you on 3 hearts |
+
+You get bond points for:
+
+- Beating an enemy while you have Saba: 1, or 2 if Saba lands the last hit
+- Beating a boss or a Putty Commander: 10
+- Every day you're partners: 5
+- Hearing a story for the first time: 3
+
+Saba says something new each time you reach a level. Your bond never goes down.
+
+The Kindred save works while Saba is in your inventory or out fighting.
 
 ## Stat upgrades
 

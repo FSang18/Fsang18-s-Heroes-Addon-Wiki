@@ -10,6 +10,14 @@ The Communicator is worn on your wrist in the hands slot. Crouch and press its a
 
 You can find one in the Command Center's storage room or a Dino Trial vault.
 
+## The unknown call { #unknown-call }
+
+If you put on a charged Communicator before you've met Zordon, someone gets in touch a few seconds later. You hear a chime and get a chat message from "Unknown" with an **[Answer]** button. If you aren't in a fight, the call opens on its own.
+
+The voice won't say who it is, but it tells you to buy a map from a village cartographer. A "Find the Command Center" mission gets pinned to your Mission Log until you get there. Once you reach the Command Center, Zordon tells you it was him.
+
+This only happens once.
+
 ## Modes
 
 | Mode | What it does |

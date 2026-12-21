@@ -8,7 +8,7 @@ You don't pick a Ranger from a menu. You have to find Zordon first, and he decid
 
 ## Becoming a Ranger
 
-1. Find the [Command Center](world/command-center.md). It is in badlands biomes. A level 2 cartographer sells a map to it for 12 emeralds and a compass.
+1. Find the [Command Center](world/command-center.md). It is in badlands biomes. A level 2 cartographer sells a map to it for 12 emeralds and a compass. If you already have a [Communicator](equipment/communicator.md#unknown-call), put it on and someone will point you there.
 2. Go in and use the teleport pad to get up to the main room.
 3. Talk to Zordon. If you don't have a Ranger power yet, he will ask if you want to join.
 4. Alpha 5 hands you an empty Power Morpher.
