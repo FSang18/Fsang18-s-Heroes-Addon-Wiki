@@ -15,6 +15,14 @@ The Morpher is what lets you morph. It goes in the belt slot, and it needs a [Po
 - Sometimes found in the storage barrels at the [Command Center](../world/command-center.md).
 - Dino Trial vaults can have one too.
 
+## Dyeing
+
+<div class="item-row"><img src="../../uploads/morphers/dyed_red.png" alt="Red" title="Red"><img src="../../uploads/morphers/dyed_blue.png" alt="Blue" title="Blue"><img src="../../uploads/morphers/dyed_yellow.png" alt="Yellow" title="Yellow"><img src="../../uploads/morphers/dyed_pink.png" alt="Pink" title="Pink"><img src="../../uploads/morphers/dyed_black.png" alt="Black" title="Black"><img src="../../uploads/morphers/dyed_green.png" alt="Green" title="Green"><img src="../../uploads/morphers/dyed_white.png" alt="White" title="White"><img src="../../uploads/morphers/dyed_threetag.png" alt="Blue and purple dye" title="Blue and purple dye"><img src="../../uploads/morphers/dyed_herotime.png" alt="Red and lime dye" title="Red and lime dye"><img src="../../uploads/morphers/dyed_rainbow.png" alt="All seven dyes" title="All seven dyes"></div>
+
+Craft a silver Morpher together with a dye to change the color of the shell. It uses the same dyes as the [Communicator](communicator.md), except green and yellow together, since that look belongs to the gold Morpher. The coin and the coin slot keep their colors.
+
+Your coin stays inside when you dye it, and the color shows on your belt and during the morph too. A gold Morpher can't be dyed.
+
 ## Augments
 
 There is a second, smaller slot in the corner of the Morpher. A Green or White Coin placed there adds its power to the Ranger you already are.
