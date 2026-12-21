@@ -11,6 +11,7 @@ Your Ranger levels up with EXP, and each level gives you 1 skill point to spend 
 | Source | EXP |
 | --- | --- |
 | Killing hostile mobs while morphed | 1 for every 10 health the mob has, at least 1 |
+| Beating [Scorpina](world/scorpina.md), [Rita](world/rita-repulsa.md) or [Lord Zedd](world/lord-zedd.md) while morphed | 500, 750 or 1000 on top of the kill EXP |
 | Being morphed | 1 a minute |
 | [Zordon's training](world/zordon-and-alpha-5.md#ranger-training) | 50 to 500 |
 | [Field missions](world/zordon-and-alpha-5.md#field-missions) | 80 to 1200 |
@@ -36,6 +37,8 @@ Each level takes a bit more EXP than the last. Going from level 1 to 2 takes 80,
 Red's unarmed set is slightly cheaper. The first three are 1 point each and the last two are 2.
 
 **Stats.** Armor, health, healing, strength and speed. The first point in a stat costs 1 skill point, the second costs 2, the third 3 and so on. Spreading your points around early on gets you more than putting them all into one stat.
+
+Abilities that say "weapon damage" use your full attack damage up to 16. Anything above 16, from strength, enchantments or other mods, only counts half for those abilities. Normal hits aren't affected.
 
 ## Buying everything
 

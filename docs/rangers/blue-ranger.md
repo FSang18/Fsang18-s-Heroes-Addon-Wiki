@@ -47,7 +47,7 @@ With every stat upgrade bought.
 <div><span>Maximum Health</span><b>30</b></div>
 <div><span>Maximum Armor</span><b>26</b></div>
 <div><span>Armor Toughness</span><b>10</b></div>
-<div><span>Power Lance Damage</span><b>11.5</b></div>
+<div><span>Power Lance Damage</span><b>13</b></div>
 <div><span>Power Lance Speed</span><b>0.95</b></div>
 <div><span>Knockback Resistance</span><b>10%</b></div>
 <div><span>Fall Damage</span><b>-50%</b></div>
@@ -186,7 +186,7 @@ Hold a stance for 2 seconds. If something hits you with a melee attack, you answ
 
 ### Power Lance { #power-lance }
 
-<p class="slot-intro">Hold right-click to charge the lance like a spear. Crouch and right-click with an empty offhand to split it into two halves, which do 7 damage each but swing much faster. Do it again to join them back together.</p>
+<p class="slot-intro">Hold right-click to charge the lance like a spear. Crouch and right-click with an empty offhand to split it into two halves, which do 5.5 damage each but swing much faster. Do it again to join them back together.</p>
 
 <div class="ability-grid" markdown>
 
@@ -202,7 +202,7 @@ Hold a stance for 2 seconds. If something hits you with a melee attack, you answ
 
 A straight poke with good reach that ignores 20% of the target's armor. Analyzed enemies take 15% more from it.
 
-<div class="chips"><span class="chip">Damage <b>130% weapon</b></span><span class="chip">Range <b>5 blocks</b></span><span class="chip">Cooldown <b>4s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>120% weapon</b></span><span class="chip">Range <b>5 blocks</b></span><span class="chip">Cooldown <b>4s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
 
 </div>
 
@@ -234,7 +234,7 @@ Spin the staff around you, knocking enemies back and deflecting projectiles. You
 
 Throw both halves of the lance. They home in on analyzed enemies and fly back to you. If both hit the same target, the second does 20% more.
 
-<div class="chips"><span class="chip">Damage <b>85% weapon each</b></span><span class="chip">Range <b>18 blocks</b></span><span class="chip">Cooldown <b>11s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>80% weapon each</b></span><span class="chip">Range <b>18 blocks</b></span><span class="chip">Cooldown <b>11s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
 
 </div>
 
@@ -266,7 +266,7 @@ Tether an enemy so it is slowed by 80% and can't jump or teleport. It holds for 
 
 Blue's finisher. Charge, then dash into a single strike that ignores 25% of the target's armor. On an analyzed enemy it ignores 50% and hits harder the more armor they have.
 
-<div class="chips"><span class="chip">Damage <b>260% weapon</b></span><span class="chip">Ignores armor <b>25% / 50%</b></span><span class="chip">Reduction <b>40%</b></span><span class="chip">Cooldown <b>32s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>240% weapon</b></span><span class="chip">Ignores armor <b>25% / 50%</b></span><span class="chip">Reduction <b>40%</b></span><span class="chip">Cooldown <b>32s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
 
 </div>
 

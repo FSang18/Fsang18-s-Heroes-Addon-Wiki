@@ -10,7 +10,7 @@ A level 4 cartographer sells a map to one for 18 emeralds and a compass.
 
 ## The fight
 
-Clear the mobs and the **Putty Commander** shows up. It has 120 health, plus 40 for every extra player. In an Ominous Trial it has 200, plus 60 for every extra player.
+Clear the mobs and the **Putty Commander** shows up. It has 120 health, plus 40 for every extra player. In an Ominous Trial it has 200, plus 60 for every extra player. In an Ominous Trial there's also a 25% chance [Scorpina](scorpina.md) comes instead, and she counts as the Commander.
 
 You get a key if you pulled your weight. That means being there for the Commander and doing at least one of these:
 

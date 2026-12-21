@@ -218,7 +218,7 @@ Hold the sword up and block 70% of the damage coming from in front of you. A qua
 
 A wide slash in front of you. It interrupts whatever it hits and breaks their armor for 4 seconds, so it is worth using before your bigger attacks.
 
-<div class="chips"><span class="chip">Damage <b>150% weapon</b></span><span class="chip">Range <b>4 blocks</b></span><span class="chip">Cooldown <b>5s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>140% weapon</b></span><span class="chip">Range <b>4 blocks</b></span><span class="chip">Cooldown <b>5s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
 
 </div>
 
@@ -234,7 +234,7 @@ A wide slash in front of you. It interrupts whatever it hits and breaks their ar
 
 A heavy overhead swing that staggers the target and also hits enemies within 3 blocks of it. It does 10% more to large mobs.
 
-<div class="chips"><span class="chip">Damage <b>225% weapon</b></span><span class="chip">Splash <b>75% weapon</b></span><span class="chip">Cooldown <b>10s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>180% weapon</b></span><span class="chip">Splash <b>60% weapon</b></span><span class="chip">Cooldown <b>10s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
 
 </div>
 
@@ -264,9 +264,9 @@ Send a wave along the ground that pops up every enemy in its path. Targets stand
 
 </div>
 
-Red's finisher. Charge up, dash through enemies for 100% weapon damage each, then finish with a huge slash. Enemies under 20% health take 25% more from that last slash.
+Red's finisher. Charge up, dash through enemies for 80% weapon damage each, then finish with a huge slash. Enemies under 20% health take 25% more from that last slash.
 
-<div class="chips"><span class="chip">Damage <b>300% weapon</b></span><span class="chip">Reduction <b>50%</b></span><span class="chip">Cooldown <b>35s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>260% weapon</b></span><span class="chip">Reduction <b>50%</b></span><span class="chip">Cooldown <b>35s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
 
 </div>
 

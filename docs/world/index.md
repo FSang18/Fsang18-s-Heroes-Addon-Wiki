@@ -12,4 +12,7 @@ title: "World"
 <a class="item-card" href="path-of-the-white-light/"><img src="../uploads/coins/white.png" alt=""><span><b>Path of the White Light</b><small>How to become the White Ranger.</small></span></a>
 <a class="item-card" href="putties/"><img src="../uploads/enemies/putty_egg.png" alt=""><span><b>Putties</b><small>Rita's foot soldiers and their patrols.</small></span></a>
 <a class="item-card" href="goldar/"><img src="../uploads/enemies/goldar_egg.png" alt=""><span><b>Goldar</b><small>Rita's winged warrior.</small></span></a>
+<a class="item-card" href="rita-repulsa/"><img src="../uploads/enemies/rita_egg.png" alt=""><span><b>Rita Repulsa</b><small>Guards the Dragon Coin.</small></span></a>
+<a class="item-card" href="scorpina/"><img src="../uploads/enemies/scorpina_egg.png" alt=""><span><b>Scorpina</b><small>Waits in Ominous Dino Trials.</small></span></a>
+<a class="item-card" href="lord-zedd/"><img src="../uploads/enemies/lord_zedd_egg.png" alt=""><span><b>Lord Zedd</b><small>Hunts the White Ranger.</small></span></a>
 </div>

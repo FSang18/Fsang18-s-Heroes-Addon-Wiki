@@ -199,7 +199,7 @@ Dash in with a five hit combo that staggers at the end. At full Harmony the last
 
 Step in and slash three times, ignoring 20% of the target's armor. At full Harmony it ignores 35% and staggers.
 
-<div class="chips"><span class="chip">Damage <b>175% weapon</b></span><span class="chip">Range <b>5.5 blocks</b></span><span class="chip">Cooldown <b>6s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>160% weapon</b></span><span class="chip">Range <b>5.5 blocks</b></span><span class="chip">Cooldown <b>6s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
 
 </div>
 
@@ -261,9 +261,9 @@ Let go of Saba. It flies at up to 3 nearby enemies, slashes and beams them for a
 
 </div>
 
-White's finisher. Charge, then release a strike that ignores 25% of the target's armor and bursts around it. At full Harmony it does 300% and ignores 40%.
+White's finisher. Charge, then release a strike that ignores 25% of the target's armor and bursts around it. At full Harmony it does 250% and ignores 40%.
 
-<div class="chips"><span class="chip">Damage <b>260% weapon</b></span><span class="chip">Range <b>22 blocks</b></span><span class="chip">Cooldown <b>38s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>220% weapon</b></span><span class="chip">Range <b>22 blocks</b></span><span class="chip">Cooldown <b>38s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
 
 </div>
 

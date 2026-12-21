@@ -45,7 +45,7 @@ With every stat upgrade bought.
 <div><span>Maximum Health</span><b>38</b></div>
 <div><span>Maximum Armor</span><b>28</b></div>
 <div><span>Armor Toughness</span><b>12</b></div>
-<div><span>Dragon Dagger Damage</span><b>13</b></div>
+<div><span>Dragon Dagger Damage</span><b>12.5</b></div>
 <div><span>Dragon Dagger Speed</span><b>2.0</b></div>
 <div><span>Bonus Attack Speed</span><b>+12%</b></div>
 <div><span>Knockback Resistance</span><b>25%</b></div>

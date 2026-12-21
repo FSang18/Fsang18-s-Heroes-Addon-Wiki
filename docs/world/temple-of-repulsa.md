@@ -38,7 +38,7 @@ Turn the mirrors to carry the light from the Dragon Crystal to the Seal Stone. R
 
 ## The coin
 
-Once all three seals are broken you can take the Dragon Power Coin from its pedestal. Every player can take one from each temple, unless that has been changed in the [settings](../settings.md).
+Once all three seals are broken, [Rita Repulsa](rita-repulsa.md) shows up to guard the coin. Beat her or chase her off, then you can take the Dragon Power Coin from its pedestal. Every player can take one from each temple, unless that has been changed in the [settings](../settings.md).
 
 ## Other loot
 

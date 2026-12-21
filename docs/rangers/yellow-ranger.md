@@ -47,7 +47,7 @@ With every stat upgrade bought.
 <div><span>Maximum Health</span><b>30</b></div>
 <div><span>Maximum Armor</span><b>25</b></div>
 <div><span>Armor Toughness</span><b>9.5</b></div>
-<div><span>Power Daggers Damage</span><b>11.5</b></div>
+<div><span>Power Daggers Damage</span><b>10.5</b></div>
 <div><span>Power Daggers Speed</span><b>2.2</b></div>
 <div><span>Bonus Attack Speed</span><b>+12%</b></div>
 <div><span>Knockback Resistance</span><b>5%</b></div>

@@ -47,7 +47,7 @@ With every stat upgrade bought.
 <div><span>Maximum Health</span><b>34</b></div>
 <div><span>Maximum Armor</span><b>27</b></div>
 <div><span>Armor Toughness</span><b>10.5</b></div>
-<div><span>Power Axe Damage</span><b>15</b></div>
+<div><span>Power Axe Damage</span><b>17</b></div>
 <div><span>Power Axe Speed</span><b>1.1</b></div>
 <div><span>Bonus Attack Speed</span><b>+15%</b></div>
 <div><span>Knockback Resistance</span><b>15%</b></div>
@@ -201,7 +201,7 @@ A six hit finisher that ends with a shockwave in the ground. Each Rhythm stack a
 
 A big overhead chop that staggers. Heavily armored enemies take 15% more. At full Rhythm it also hits everything around the target.
 
-<div class="chips"><span class="chip">Damage <b>180% weapon</b></span><span class="chip">Rhythm <b>+2</b></span><span class="chip">Cooldown <b>6s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>160% weapon</b></span><span class="chip">Rhythm <b>+2</b></span><span class="chip">Cooldown <b>6s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
 
 </div>
 
@@ -215,9 +215,9 @@ A big overhead chop that staggers. Heavily armored enemies take 15% more. At ful
 
 </div>
 
-Swing all the way around and knock enemies away. At full Rhythm you swing back the other way for another 60%.
+Swing all the way around and knock enemies away. At full Rhythm you swing back the other way for another 50%.
 
-<div class="chips"><span class="chip">Damage <b>120% weapon</b></span><span class="chip">Range <b>4 blocks</b></span><span class="chip">Cooldown <b>9s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>100% weapon</b></span><span class="chip">Range <b>4 blocks</b></span><span class="chip">Cooldown <b>9s</b></span><span class="chip">Cost <b>1 SP</b></span></div>
 
 </div>
 
@@ -233,7 +233,7 @@ Swing all the way around and knock enemies away. At full Rhythm you swing back t
 
 Charge 9 blocks, carry the first enemy you run into, then swing up and launch it.
 
-<div class="chips"><span class="chip">Damage <b>80% + 120% weapon</b></span><span class="chip">Rhythm <b>+2</b></span><span class="chip">Cooldown <b>11s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>60% + 100% weapon</b></span><span class="chip">Rhythm <b>+2</b></span><span class="chip">Cooldown <b>11s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
 
 </div>
 
@@ -249,7 +249,7 @@ Charge 9 blocks, carry the first enemy you run into, then swing up and launch it
 
 Snap the axe into a cannon for one blast. It does 2% more per Rhythm stack, and the explosion is bigger at full Rhythm.
 
-<div class="chips"><span class="chip">Damage <b>14</b></span><span class="chip">Explosion <b>5</b></span><span class="chip">Range <b>30 blocks</b></span><span class="chip">Cooldown <b>16s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>18</b></span><span class="chip">Explosion <b>6</b></span><span class="chip">Range <b>30 blocks</b></span><span class="chip">Cooldown <b>16s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
 
 </div>
 
@@ -265,7 +265,7 @@ Snap the axe into a cannon for one blast. It does 2% more per Rhythm stack, and 
 
 Black's finisher. Three heavy swings, then a cannon blast at the end. You are slowed while it runs.
 
-<div class="chips"><span class="chip">Damage <b>420% weapon total</b></span><span class="chip">Reduction <b>50%</b></span><span class="chip">Cooldown <b>35s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
+<div class="chips"><span class="chip">Damage <b>270% weapon total</b></span><span class="chip">Reduction <b>50%</b></span><span class="chip">Cooldown <b>35s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
 
 </div>
 
