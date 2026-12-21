@@ -39,9 +39,12 @@ If you die while morphed you will demorph. You keep your Morpher and the coin in
 | --- | --- |
 | **M** | Morph and demorph |
 | **N** (hold) | Open the Weapon Slider. Scroll to a weapon, then right-click to take it out or put it away |
+| **J** | Talk to [Saba](rangers/white-ranger.md#talking-to-saba) as the White Ranger. While Saba is fighting on its own, J sends it after the enemy you're looking at |
+| **Crouch + J** | While Saba is fighting on its own, call it back to guard you |
+| **Crouch + right-click** with the Dragon Dagger | Play [Dragon's Anthem](rangers/green-ranger.md#dragons-anthem) |
 | Ability keys | Your Ranger's abilities, the same keys as any Palladium power |
 
-You can change these in Controls.
+You can change M, N and J in Controls, under FSang Rangers.
 
 ## Unarmed and armed
 

@@ -47,6 +47,7 @@ extra_css:
   
 extra_javascript:
   - javascripts/move-version.js
+  - javascripts/coin-cycle.js
 
 hooks:
   - hooks/pill_links.py
@@ -102,7 +103,9 @@ nav:
   - world/index.md
   - Command Center: world/command-center.md
   - Dino Trials: world/dino-trials.md
+  - Goldar: world/goldar.md
   - Path of the White Light: world/path-of-the-white-light.md
+  - Putties: world/putties.md
   - Temple of Repulsa: world/temple-of-repulsa.md
   - Zordon and Alpha 5: world/zordon-and-alpha-5.md
 - Levels and Skill Points: leveling.md

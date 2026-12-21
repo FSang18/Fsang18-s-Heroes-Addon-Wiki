@@ -28,6 +28,15 @@ You can change these from the Mods menu, under FSang18's Mighty Morphin' and the
 | Temple of Repulsa Chance | 100% | Lower this to make them rarer |
 | One Dragon Coin Per Player | On | Everyone can take a coin from the same temple. When off, each temple only has one |
 
+## Goldar and Putties
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Putty Patrols | On | Whether [Putty patrols](world/putties.md#patrols) can show up in the Overworld |
+| Goldar Patrol Chance | 1% | Chance a Putty patrol is led by [Goldar](world/goldar.md) |
+| Goldar Revisit Chance | 3% | Chance each minute Goldar comes back to a temple you've already beaten. 0 turns it off |
+| Goldar Grow Chance | 5% | Chance Rita makes Goldar grow instead of letting you beat him |
+
 ## Zordon and the White Light
 
 There are also settings for how often Zordon talks, whether he shows subtitles, and the karma needed for each step of the [Path of the White Light](world/path-of-the-white-light.md).

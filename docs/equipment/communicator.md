@@ -28,11 +28,11 @@ Every mode uses energy, and teleporting uses the most. It holds 5,000. Put it in
 
 ## Colors
 
-<div class="item-row"><img src="../../uploads/communicators/red.png" alt="Red" title="Red"><img src="../../uploads/communicators/blue.png" alt="Blue" title="Blue"><img src="../../uploads/communicators/yellow.png" alt="Yellow" title="Yellow"><img src="../../uploads/communicators/pink.png" alt="Pink" title="Pink"><img src="../../uploads/communicators/black.png" alt="Black" title="Black"><img src="../../uploads/communicators/green.png" alt="Green" title="Green"><img src="../../uploads/communicators/white.png" alt="White" title="White"><img src="../../uploads/communicators/threetag.png" alt="Blue and purple dye" title="Blue and purple dye"><img src="../../uploads/communicators/herotime.png" alt="Red and lime dye" title="Red and lime dye"><img src="../../uploads/communicators/dragon_shield.png" alt="Green and yellow dye" title="Green and yellow dye"><img src="../../uploads/communicators/rainbow.png" alt="All seven dyes" title="All seven dyes"></div>
+<div class="item-row named"><figure><img src="../../uploads/communicators/red.png" alt="Red" title="Red"><figcaption>Red</figcaption></figure><figure><img src="../../uploads/communicators/blue.png" alt="Blue" title="Blue"><figcaption>Blue</figcaption></figure><figure><img src="../../uploads/communicators/yellow.png" alt="Yellow" title="Yellow"><figcaption>Yellow</figcaption></figure><figure><img src="../../uploads/communicators/pink.png" alt="Pink" title="Pink"><figcaption>Pink</figcaption></figure><figure><img src="../../uploads/communicators/black.png" alt="Black" title="Black"><figcaption>Black</figcaption></figure><figure><img src="../../uploads/communicators/green.png" alt="Green" title="Green"><figcaption>Green</figcaption></figure><figure><img src="../../uploads/communicators/white.png" alt="White" title="White"><figcaption>White</figcaption></figure><figure><img src="../../uploads/communicators/threetag.png" alt="ThreeTAG" title="ThreeTAG"><figcaption>ThreeTAG</figcaption></figure><figure><img src="../../uploads/communicators/herotime.png" alt="Gravestone" title="Gravestone"><figcaption>Gravestone</figcaption></figure><figure><img src="../../uploads/communicators/dragon_shield.png" alt="Dragon Shield" title="Dragon Shield"><figcaption>Dragon Shield</figcaption></figure><figure><img src="../../uploads/communicators/rainbow.png" alt="Rainbow" title="Rainbow"><figcaption>Rainbow</figcaption></figure></div>
 
 Craft the Communicator together with a dye to change the color of it. Red, blue, yellow, pink, black, green and white all work, and there are four extra ones:
 
-- Blue and purple dye
-- Red and lime dye
-- Green and yellow dye
-- Red, orange, yellow, green, blue, purple and pink dye
+- ThreeTAG: blue and purple dye
+- Gravestone: red and lime dye
+- Dragon Shield: green and yellow dye
+- Rainbow: red, orange, yellow, green, blue, purple and pink dye

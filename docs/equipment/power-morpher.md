@@ -5,7 +5,7 @@ nav_first: true
 
 # Power Morpher
 
-<div class="item-row"><img src="../../uploads/morphers/silver_empty.png" alt="Empty Power Morpher" title="Empty Power Morpher"><img src="../../uploads/morphers/silver_red.png" alt="Morpher with a Red coin" title="Morpher with a Red coin"></div>
+<div class="item-row named"><figure><img src="../../uploads/morphers/silver_empty.png" alt="Empty" title="Empty"><figcaption>Empty</figcaption></figure><figure><img src="../../uploads/morphers/silver_red.png" alt="With a coin" title="With a coin"><figcaption>With a coin</figcaption></figure></div>
 
 The Morpher is what lets you morph. It goes in the belt slot, and it needs a [Power Coin](power-coins.md) inside to do anything. Use it to open it up and change the coin.
 
@@ -17,7 +17,7 @@ The Morpher is what lets you morph. It goes in the belt slot, and it needs a [Po
 
 ## Dyeing
 
-<div class="item-row"><img src="../../uploads/morphers/dyed_red.png" alt="Red" title="Red"><img src="../../uploads/morphers/dyed_blue.png" alt="Blue" title="Blue"><img src="../../uploads/morphers/dyed_yellow.png" alt="Yellow" title="Yellow"><img src="../../uploads/morphers/dyed_pink.png" alt="Pink" title="Pink"><img src="../../uploads/morphers/dyed_black.png" alt="Black" title="Black"><img src="../../uploads/morphers/dyed_green.png" alt="Green" title="Green"><img src="../../uploads/morphers/dyed_white.png" alt="White" title="White"><img src="../../uploads/morphers/dyed_threetag.png" alt="Blue and purple dye" title="Blue and purple dye"><img src="../../uploads/morphers/dyed_herotime.png" alt="Red and lime dye" title="Red and lime dye"><img src="../../uploads/morphers/dyed_rainbow.png" alt="All seven dyes" title="All seven dyes"></div>
+<div class="item-row named"><figure><img src="../../uploads/morphers/dyed_red_red.png" alt="Red" title="Red" data-dye="red"><figcaption>Red</figcaption></figure><figure><img src="../../uploads/morphers/dyed_blue_red.png" alt="Blue" title="Blue" data-dye="blue"><figcaption>Blue</figcaption></figure><figure><img src="../../uploads/morphers/dyed_yellow_red.png" alt="Yellow" title="Yellow" data-dye="yellow"><figcaption>Yellow</figcaption></figure><figure><img src="../../uploads/morphers/dyed_pink_red.png" alt="Pink" title="Pink" data-dye="pink"><figcaption>Pink</figcaption></figure><figure><img src="../../uploads/morphers/dyed_black_red.png" alt="Black" title="Black" data-dye="black"><figcaption>Black</figcaption></figure><figure><img src="../../uploads/morphers/dyed_green_red.png" alt="Green" title="Green" data-dye="green"><figcaption>Green</figcaption></figure><figure><img src="../../uploads/morphers/dyed_white_red.png" alt="White" title="White" data-dye="white"><figcaption>White</figcaption></figure><figure><img src="../../uploads/morphers/dyed_threetag_red.png" alt="ThreeTAG" title="ThreeTAG" data-dye="threetag"><figcaption>ThreeTAG</figcaption></figure><figure><img src="../../uploads/morphers/dyed_herotime_red.png" alt="Gravestone" title="Gravestone" data-dye="herotime"><figcaption>Gravestone</figcaption></figure><figure><img src="../../uploads/morphers/dyed_rainbow_red.png" alt="Rainbow" title="Rainbow" data-dye="rainbow"><figcaption>Rainbow</figcaption></figure></div>
 
 Craft a silver Morpher together with a dye to change the color of the shell. It uses the same dyes as the [Communicator](communicator.md), except green and yellow together, since that look belongs to the gold Morpher. The coin and the coin slot keep their colors.
 
@@ -29,13 +29,13 @@ There is a second, smaller slot in the corner of the Morpher. A Green or White C
 
 ### Green Coin augment { #green-coin-augment }
 
-<div class="item-row"><img src="../../uploads/morphers/gold_red.png" alt="Gold Morpher (Red)" title="Gold Morpher (Red)"><img src="../../uploads/morphers/gold_blue.png" alt="Gold Morpher (Blue)" title="Gold Morpher (Blue)"><img src="../../uploads/morphers/gold_yellow.png" alt="Gold Morpher (Yellow)" title="Gold Morpher (Yellow)"><img src="../../uploads/morphers/gold_pink.png" alt="Gold Morpher (Pink)" title="Gold Morpher (Pink)"><img src="../../uploads/morphers/gold_black.png" alt="Gold Morpher (Black)" title="Gold Morpher (Black)"><img src="../../uploads/morphers/gold_green.png" alt="Gold Morpher (Green)" title="Gold Morpher (Green)"></div>
+<div class="item-row named"><figure><img src="../../uploads/morphers/gold_red.png" alt="Red" title="Red"><figcaption>Red</figcaption></figure><figure><img src="../../uploads/morphers/gold_blue.png" alt="Blue" title="Blue"><figcaption>Blue</figcaption></figure><figure><img src="../../uploads/morphers/gold_yellow.png" alt="Yellow" title="Yellow"><figcaption>Yellow</figcaption></figure><figure><img src="../../uploads/morphers/gold_pink.png" alt="Pink" title="Pink"><figcaption>Pink</figcaption></figure><figure><img src="../../uploads/morphers/gold_black.png" alt="Black" title="Black"><figcaption>Black</figcaption></figure><figure><img src="../../uploads/morphers/gold_green.png" alt="Green" title="Green"><figcaption>Green</figcaption></figure></div>
 
 Turns the Morpher gold and gives you the **Dragon Shield**.
 
 - 15% less damage taken
 - 6 more health
-- Lets you buy the Dragon Dagger for 3 skill points
+- Lets you buy the Dragon Dagger for 3 skill points. It comes with [Dragon's Anthem](../rangers/green-ranger.md#dragons-anthem): crouch and right-click with it to play a song that buffs you and your allies
 
 Works with Red, Blue, Yellow, Pink and Black.
 

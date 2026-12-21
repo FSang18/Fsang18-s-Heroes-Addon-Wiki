@@ -62,3 +62,7 @@
   .md-typeset .suit-row figure { width: 4.6rem; }
   .md-typeset .suit-row img { height: 8.4rem; }
 }
+.md-typeset .item-row.named { gap: .9rem .7rem; }
+.md-typeset .item-row.named figure { width: 4.8rem; margin: 0; text-align: center; }
+.md-typeset .item-row.named img { display: block; margin: 0 auto; }
+.md-typeset .item-row.named figcaption { max-width: none; margin: .35rem 0 0; font-size: .7rem; font-style: normal; font-weight: 700; line-height: 1.2; }

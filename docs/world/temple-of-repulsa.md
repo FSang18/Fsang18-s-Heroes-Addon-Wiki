@@ -24,9 +24,11 @@ Right-click a dial to turn it to the next symbol.
 
 ### Putty hall
 
-The only real fight in the temple. Five waves of Putty Patrollers: 5, 6, 7, 8 and then 10. Bringing friends adds up to 4 more to each wave.
+The main fight in the temple. Five waves of Putty Patrollers: 5, 6, 7, 8 and then 10. Bringing friends adds up to 4 more to each wave.
 
-Putties telegraph their big attacks. Watch for the windup and move.
+Putties telegraph their big attacks. Watch for the windup and move. More about them on the [Putties](putties.md) page.
+
+The first time you clear the hall, [Goldar](goldar.md) shows up after the fifth wave. The second seal doesn't break until he's gone. Once all three seals are down he can still come back now and then while you're inside.
 
 ### Mirror vault
 

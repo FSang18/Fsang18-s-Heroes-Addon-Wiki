@@ -299,6 +299,31 @@ Land 5 hits in Sword mode to charge it, then fire in Blaster mode. When White us
 
 </div>
 
+## Talking to Saba { #talking-to-saba }
+
+Saba talks. While you're morphed as the White Ranger and have Saba anywhere in your inventory, press **J** to talk to it.
+
+| Option | What you get |
+| --- | --- |
+| Any advice? | A tip about fighting as the White Ranger |
+| Tell me a story | One of Saba's 10 stories |
+| I have a question | A list of questions you can ask Saba |
+| How are we doing? | What you've done together: how many enemies you've beaten, your toughest fight and how long you've been partners |
+| What about ...? | Shows up if you were looking at a mob when you pressed J. Saba tells you how many of them you've beaten and how to fight them, using only abilities you've unlocked |
+| How's our mission? | A hint for the mission Zordon gave you |
+| Quiet for a while | Saba stops talking for 10 minutes. It still warns you about anything urgent |
+
+Some stories are locked at first. They open once you've beaten 25 or 100 enemies together, reached White level 10, or been partners for 7 days. A locked story tells you what it's waiting for.
+
+Saba also talks on its own. It comments on the fight, on other Rangers nearby, on the Dragon's Anthem, on beating something tougher than ever before, and on holidays.
+
+### Giving Saba orders { #saba-orders }
+
+While Saba is out fighting on its own with [Saba's Autonomous Assault](#saba), the J key gives it orders instead:
+
+- **J while looking at an enemy:** Saba goes after that enemy. A gold ring shows who it's after. This doesn't use up one of its 3 targets.
+- **Crouch + J:** Saba comes back and circles you. It blocks the next melee hit aimed at you and then goes after whoever threw it.
+
 ## Stat upgrades
 
 | Stat | Points | When maxed |

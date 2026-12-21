@@ -253,22 +253,6 @@ Guard your front for 2 seconds. The first enemy to hit you in melee gets counter
 
 <div class="ab-head" markdown>
 
-![](../uploads/abilities/green/dagger-melody.png){ .ab-icon }
-
-#### Dragon Dagger Melody
-
-</div>
-
-Play the dagger for up to 5 seconds. Allied Rangers within 8 blocks take 10% less damage and deal 5% more, and you gain up to 2 Resonance.
-
-<div class="chips"><span class="chip">Range <b>8 blocks</b></span><span class="chip">Resonance <b>+2</b></span><span class="chip">Cooldown <b>24s</b></span><span class="chip">Cost <b>2 SP</b></span></div>
-
-</div>
-
-<div class="ability wide" markdown>
-
-<div class="ab-head" markdown>
-
 ![](../uploads/abilities/green/energy-breaker.png){ .ab-icon }
 
 #### Dragonzord Energy Breaker
@@ -282,6 +266,40 @@ Green's finisher. Charge for a second and release a wave that goes through enemi
 </div>
 
 </div>
+
+<div class="ability wide" markdown>
+
+<div class="ab-head" markdown>
+
+![](../uploads/abilities/green/dagger-throw.png){ .ab-icon }
+
+#### Dragon Dagger Throw
+
+</div>
+
+Throw the Dagger up to 24 blocks. It spins through up to 3 enemies for 8 damage, then flies back to your hand and hits them again for 4 on the way.
+
+<div class="chips"><span class="chip">Damage <b>8, then 4</b></span><span class="chip">Range <b>24 blocks</b></span><span class="chip">Cooldown <b>8s</b></span><span class="chip">Cost <b>3 SP</b></span></div>
+
+</div>
+
+</div>
+
+<div class="power-section cat-weapon" markdown>
+
+### Dragon's Anthem { #dragons-anthem }
+
+You get this for free with the Dragon Dagger, and so does any Ranger who buys the Dagger through the [Green Coin augment](../equipment/power-morpher.md#green-coin-augment). It isn't on your ability bar. Crouch and right-click with the Dagger in your main hand to play it.
+
+You play for 5 seconds and build up to 2 Resonance. You move at half speed and can't attack while you play, but getting hit doesn't stop the song. When it ends, you and every ally within 16 blocks get **Dragon's Anthem** for 20 seconds:
+
+- 15% more damage
+- 10% more movement and attack speed
+- 10% more armor and toughness
+- 20% more healing
+- 5% less damage taken
+
+The cooldown is 60 seconds, or 10 seconds if you stop early. The Dagger shows the cooldown on its item.
 
 </div>
 
