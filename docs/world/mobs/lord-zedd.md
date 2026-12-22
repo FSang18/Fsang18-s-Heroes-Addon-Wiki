@@ -5,15 +5,15 @@ title: "Lord Zedd"
 # Lord Zedd
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/lord_zedd.png" alt="Lord Zedd from the front"><figcaption>Front</figcaption></figure>
-<figure><img src="../../uploads/enemies/lord_zedd_back.png" alt="Lord Zedd from the back"><figcaption>Back</figcaption></figure>
+<figure><img src="../../../uploads/enemies/lord_zedd.png" alt="Lord Zedd from the front"><figcaption>Front</figcaption></figure>
+<figure><img src="../../../uploads/enemies/lord_zedd_back.png" alt="Lord Zedd from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 The emperor of evil, and the toughest villain in the mod. He goes after the White Ranger, and anyone trying to become one.
 
 ## Where you find him
 
-Zedd only shows up for players who have the [White Ranger](../rangers/white-ranger.md) power or have started the White Light trials to earn it. On a full moon night in the Overworld, your Communicator chimes and he calls you out. A few seconds later he appears 7 to 12 blocks away.
+Zedd only shows up for players who have the [White Ranger](../../rangers/white-ranger.md) power or have started the White Light trials to earn it. On a full moon night in the Overworld, your Communicator chimes and he calls you out. A few seconds later he appears 7 to 12 blocks away.
 
 He can only challenge you once per full moon. If you see the chime, get ready.
 
@@ -53,7 +53,7 @@ Zedd never escapes. The first fight is the real one.
 Every Ranger who helped beat him while morphed gets **1000 Ranger EXP** on top of the normal kill EXP.
 
 <div class="item-cards">
-<div class="item-card"><img src="../../uploads/enemies/zedd_staff.png" alt=""><span><b>Z-Staff</b><small>9 attack damage, 1.2 attack speed.</small></span></div>
+<div class="item-card"><img src="../../../uploads/enemies/zedd_staff.png" alt=""><span><b>Z-Staff</b><small>9 attack damage, 1.2 attack speed.</small></span></div>
 </div>
 
 ## Missions and advancements

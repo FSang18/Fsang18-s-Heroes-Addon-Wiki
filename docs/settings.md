@@ -32,11 +32,20 @@ You can change these from the Mods menu, under FSang18's Mighty Morphin' and the
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| Putty Patrols | On | Whether [Putty patrols](world/putties.md#patrols) can show up in the Overworld |
-| Goldar Patrol Chance | 1% | Chance a Putty patrol is led by [Goldar](world/goldar.md) |
-| Z-Putty Patrol Chance | 33% | Chance a Putty patrol is all [Z-Putties](world/z-putties.md) once you've beaten Rita. 0 turns it off |
+| Putty Patrols | On | Whether [Putty patrols](world/mobs/putties.md#patrols) can show up in the Overworld |
+| Goldar Patrol Chance | 1% | Chance a Putty patrol is led by [Goldar](world/mobs/goldar.md) |
+| Z-Putty Patrol Chance | 33% | Chance a Putty patrol is all [Z-Putties](world/mobs/z-putties.md) once you've beaten Rita. 0 turns it off |
 | Goldar Revisit Chance | 3% | Chance each minute Goldar comes back to a temple you've already beaten. 0 turns it off |
 | Goldar Grow Chance | 5% | Chance Rita makes Goldar grow instead of letting you beat him |
+
+## Monster of the Week
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Monster of the Week | On | Whether [monsters](world/mobs/monster-of-the-week.md) show up at all |
+| Fewest Days Between Monsters | 3 | The shortest wait, in Minecraft days |
+| Most Days Between Monsters | 5 | The longest wait, in Minecraft days |
+| Monster Stay (minutes) | 10 | How long a monster stays before it leaves on its own |
 
 ## Zordon and the White Light
 

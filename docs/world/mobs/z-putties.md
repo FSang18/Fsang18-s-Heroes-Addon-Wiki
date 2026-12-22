@@ -5,8 +5,8 @@ title: "Z-Putties"
 # Z-Putties
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/z_putty.png" alt="Z-Putty from the front"><figcaption>Front</figcaption></figure>
-<figure><img src="../../uploads/enemies/z_putty_back.png" alt="Z-Putty from the back"><figcaption>Back</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty.png" alt="Z-Putty from the front"><figcaption>Front</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_back.png" alt="Z-Putty from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 Lord Zedd's Putties. They're a lot tougher than [Rita's](putties.md), but the big Z on their chest is also their weak spot.
@@ -30,9 +30,9 @@ They're a little faster than normal Putties, and each one gives 15 Ranger EXP.
 Normal hits only do half damage. Hits on the Z do full damage, and three of them shatter a Z-Putty no matter how much health it has left.
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/z_putty_z0.png" alt="The Z with no damage" style="height:auto"><figcaption>No hits</figcaption></figure>
-<figure><img src="../../uploads/enemies/z_putty_z1.png" alt="The Z with a few cracks" style="height:auto"><figcaption>First hit</figcaption></figure>
-<figure><img src="../../uploads/enemies/z_putty_z2.png" alt="The Z cracked and glowing red" style="height:auto"><figcaption>Second hit</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_z0.png" alt="The Z with no damage" style="height:auto"><figcaption>No hits</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_z1.png" alt="The Z with a few cracks" style="height:auto"><figcaption>First hit</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_z2.png" alt="The Z cracked and glowing red" style="height:auto"><figcaption>Second hit</figcaption></figure>
 </div>
 
 - You have to be in front of it and aiming at the Z.
@@ -44,10 +44,10 @@ Normal hits only do half damage. Hits on the Z do full damage, and three of them
 ## Moves
 
 <div class="suit-row">
-<figure style="width:6.7rem"><img src="../../uploads/enemies/z_putty_swipe.png" alt="Z-Putty raising a claw"><figcaption>Claw Swipe</figcaption></figure>
-<figure><img src="../../uploads/enemies/z_putty_pounce.png" alt="Z-Putty about to pounce"><figcaption>Pounce</figcaption></figure>
-<figure><img src="../../uploads/enemies/z_putty_cover.png" alt="Z-Putty covering the Z"><figcaption>Cover Up</figcaption></figure>
-<figure style="width:7.9rem"><img src="../../uploads/enemies/z_putty_tumble.png" alt="Z-Putty tumbling"><figcaption>Tumble</figcaption></figure>
+<figure style="width:6.7rem"><img src="../../../uploads/enemies/z_putty_swipe.png" alt="Z-Putty raising a claw"><figcaption>Claw Swipe</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_pounce.png" alt="Z-Putty about to pounce"><figcaption>Pounce</figcaption></figure>
+<figure><img src="../../../uploads/enemies/z_putty_cover.png" alt="Z-Putty covering the Z"><figcaption>Cover Up</figcaption></figure>
+<figure style="width:7.9rem"><img src="../../../uploads/enemies/z_putty_tumble.png" alt="Z-Putty tumbling"><figcaption>Tumble</figcaption></figure>
 </div>
 
 - **Claw Swipe.** Raises an arm, then swipes twice for 5 damage each.

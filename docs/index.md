@@ -37,7 +37,7 @@ hide:
 <div class="home-cards">
 <a class="home-card hc-powers" href="rangers/" style="--c:#f87171"><span class="home-ico"></span><b>Rangers</b><span>All seven Rangers, their abilities, weapons and stats.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-items" href="equipment/" style="--c:#38bdf8"><span class="home-ico"></span><b>Equipment</b><span>Morphers, Power Coins, the Blade Blaster and more.</span><i class="home-go">&rarr;</i></a>
-<a class="home-card hc-blocks" href="world/" style="--c:#34d399"><span class="home-ico"></span><b>World</b><span>The Command Center, Dino Trials, the Temple of Repulsa, Putties and Goldar.</span><i class="home-go">&rarr;</i></a>
+<a class="home-card hc-blocks" href="world/" style="--c:#34d399"><span class="home-ico"></span><b>World</b><span>The Command Center, Dino Trials, the Temple of Repulsa and every mob.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-skill-point-system" href="leveling/" style="--c:#ffc928"><span class="home-ico"></span><b>Levels and Skill Points</b><span>How to level up and what to spend points on.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-suitsets" href="suit-styles/" style="--c:#f472b6"><span class="home-ico"></span><b>Suit Styles</b><span>Prime, Ninja, Alien, the Tiger suit and the skirt.</span><i class="home-go">&rarr;</i></a>
 <a class="home-card hc-commands" href="commands/" style="--c:#94a3b8"><span class="home-ico"></span><b>Commands</b><span>Commands for server owners.</span><i class="home-go">&rarr;</i></a>

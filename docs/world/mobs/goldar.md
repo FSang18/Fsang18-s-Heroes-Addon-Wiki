@@ -5,15 +5,15 @@ title: "Goldar"
 # Goldar
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/goldar.png" alt="Goldar from the front"><figcaption>Front</figcaption></figure>
-<figure><img src="../../uploads/enemies/goldar_back.png" alt="Goldar from the back"><figcaption>Back</figcaption></figure>
+<figure><img src="../../../uploads/enemies/goldar.png" alt="Goldar from the front"><figcaption>Front</figcaption></figure>
+<figure><img src="../../../uploads/enemies/goldar_back.png" alt="Goldar from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 Rita's winged warrior. He's a boss with his own health bar, a netherite sword and a few tricks you'll want to learn before you take him on.
 
 ## Where you find him
 
-- **Temple of Repulsa.** The first time you clear the Putty hall, Goldar shows up after the fifth wave. The second seal won't break until he's gone. See the [Temple of Repulsa](temple-of-repulsa.md#putty-hall).
+- **Temple of Repulsa.** The first time you clear the Putty hall, Goldar shows up after the fifth wave. The second seal won't break until he's gone. See the [Temple of Repulsa](../temple-of-repulsa.md#putty-hall).
 - **Back at the temple.** Once all three seals are broken, there's a 3% chance each minute that he turns up again while you're inside. It can only happen once every 20 minutes per temple.
 - **Putty patrols.** About 1 in 100 [Putty patrols](putties.md#patrols) is led by Goldar. If you're carrying a Communicator, Zordon warns you.
 - **Spawn egg.** There's a Goldar Spawn Egg in creative.

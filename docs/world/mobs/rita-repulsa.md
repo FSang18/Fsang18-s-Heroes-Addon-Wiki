@@ -5,15 +5,15 @@ title: "Rita Repulsa"
 # Rita Repulsa
 
 <div class="suit-row">
-<figure style="width:7.4rem"><img src="../../uploads/enemies/rita.png" alt="Rita Repulsa from the front"><figcaption>Front</figcaption></figure>
-<figure style="width:7.4rem"><img src="../../uploads/enemies/rita_back.png" alt="Rita Repulsa from the back"><figcaption>Back</figcaption></figure>
+<figure style="width:7.4rem"><img src="../../../uploads/enemies/rita.png" alt="Rita Repulsa from the front"><figcaption>Front</figcaption></figure>
+<figure style="width:7.4rem"><img src="../../../uploads/enemies/rita_back.png" alt="Rita Repulsa from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 The witch behind the Putties, Goldar and the Temple of Repulsa. She's a boss with her own health bar. She never fights up close, so expect to chase her.
 
 ## Where you find her
 
-- **Temple of Repulsa.** When the third seal breaks, Rita shows up near the coin. Nobody can take the Power Coin while she's within 48 blocks of it. See the [Temple of Repulsa](temple-of-repulsa.md).
+- **Temple of Repulsa.** When the third seal breaks, Rita shows up near the coin. Nobody can take the Power Coin while she's within 48 blocks of it. See the [Temple of Repulsa](../temple-of-repulsa.md).
 - **Back at the temple.** When [Goldar](goldar.md) would come back to a temple you've beaten, there's a 30% chance Rita comes instead.
 - **Spawn egg.** There's a Rita Repulsa Spawn Egg in creative.
 
@@ -42,10 +42,10 @@ Like Goldar, the first time you fight Rita she teleports away when she gets low 
 | 2 random pieces of the Rita Repulsa armor set | Always (20% chance of all 4) |
 | Rita's Wand | 25% |
 
-Every Ranger who helped beat her while morphed gets **750 Ranger EXP** on top of the normal kill EXP. She also counts as a boss for the [Trial of Courage](path-of-the-white-light.md).
+Every Ranger who helped beat her while morphed gets **750 Ranger EXP** on top of the normal kill EXP. She also counts as a boss for the [Trial of Courage](../path-of-the-white-light.md).
 
 <div class="item-cards">
-<div class="item-card"><img src="../../uploads/enemies/rita_wand.png" alt=""><span><b>Rita's Wand</b><small>6 attack damage, 1.8 attack speed.</small></span></div>
+<div class="item-card"><img src="../../../uploads/enemies/rita_wand.png" alt=""><span><b>Rita's Wand</b><small>6 attack damage, 1.8 attack speed.</small></span></div>
 </div>
 
 ## Missions and advancements

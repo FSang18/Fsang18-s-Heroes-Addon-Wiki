@@ -5,7 +5,7 @@ title: "Putties"
 # Putties
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/putty.png" alt="Putty Patroller"><figcaption>Putty Patroller</figcaption></figure>
+<figure><img src="../../../uploads/enemies/putty.png" alt="Putty Patroller"><figcaption>Putty Patroller</figcaption></figure>
 </div>
 
 Rita's clay foot soldiers. One on its own isn't much trouble, but they come in groups and they hit harder than they look.
@@ -13,8 +13,8 @@ Rita's clay foot soldiers. One on its own isn't much trouble, but they come in g
 ## Where you find them
 
 - **Patrols.** Once you've had a Morpher in your hands, or you've become the White Ranger, Putty patrols can come after you in the Overworld. Players who haven't got that far are left alone.
-- **Temple of Repulsa.** The Putty hall sends five waves at you. See the [Temple of Repulsa](temple-of-repulsa.md#putty-hall).
-- **Dino Trials.** The Putty Commander is the boss of every [Dino Trial](dino-trials.md).
+- **Temple of Repulsa.** The Putty hall sends five waves at you. See the [Temple of Repulsa](../temple-of-repulsa.md#putty-hall).
+- **Dino Trials.** The Putty Commander is the boss of every [Dino Trial](../dino-trials.md).
 - **Spawn egg.** There's a Putty Spawn Egg in creative.
 
 ## Putty Patrollers

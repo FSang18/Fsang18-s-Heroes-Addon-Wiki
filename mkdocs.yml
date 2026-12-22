@@ -103,14 +103,24 @@ nav:
   - world/index.md
   - Command Center: world/command-center.md
   - Dino Trials: world/dino-trials.md
-  - Goldar: world/goldar.md
-  - Lord Zedd: world/lord-zedd.md
+  - Mobs:
+    - world/mobs/index.md
+    - Monster of the Week: world/mobs/monster-of-the-week.md
+    - Beehemoth: world/mobs/beehemoth.md
+    - Bone Conductor: world/mobs/bone-conductor.md
+    - Captain Inkbeard: world/mobs/captain-inkbeard.md
+    - Dead Lift: world/mobs/dead-lift.md
+    - Goldar: world/mobs/goldar.md
+    - Lord Zedd: world/mobs/lord-zedd.md
+    - Putties: world/mobs/putties.md
+    - Rita Repulsa: world/mobs/rita-repulsa.md
+    - Scorpina: world/mobs/scorpina.md
+    - Short Fuse: world/mobs/short-fuse.md
+    - Sir Wilts-a-Lot: world/mobs/sir-wilts-a-lot.md
+    - The Endertaker: world/mobs/endertaker.md
+    - Z-Putties: world/mobs/z-putties.md
   - Path of the White Light: world/path-of-the-white-light.md
-  - Putties: world/putties.md
-  - Rita Repulsa: world/rita-repulsa.md
-  - Scorpina: world/scorpina.md
   - Temple of Repulsa: world/temple-of-repulsa.md
-  - Z-Putties: world/z-putties.md
   - Zordon and Alpha 5: world/zordon-and-alpha-5.md
 - Levels and Skill Points: leveling.md
 - Suit Styles: suit-styles.md

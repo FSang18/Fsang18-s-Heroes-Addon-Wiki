@@ -5,15 +5,15 @@ title: "Scorpina"
 # Scorpina
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/scorpina.png" alt="Scorpina from the front"><figcaption>Front</figcaption></figure>
-<figure><img src="../../uploads/enemies/scorpina_back.png" alt="Scorpina from the back"><figcaption>Back</figcaption></figure>
+<figure><img src="../../../uploads/enemies/scorpina.png" alt="Scorpina from the front"><figcaption>Front</figcaption></figure>
+<figure><img src="../../../uploads/enemies/scorpina_back.png" alt="Scorpina from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 Rita's swordswoman. She's quick, she hits often and she doesn't like getting hit back.
 
 ## Where you find her
 
-- **Ominous Dino Trials.** In an Ominous run there's a 25% chance Scorpina takes the Putty Commander's place at the end. She counts as the Commander for the trial rewards. See [Dino Trials](dino-trials.md).
+- **Ominous Dino Trials.** In an Ominous run there's a 25% chance Scorpina takes the Putty Commander's place at the end. She counts as the Commander for the trial rewards. See [Dino Trials](../dino-trials.md).
 - **Spawn egg.** There's a Scorpina Spawn Egg in creative.
 
 ## Stats
@@ -43,10 +43,10 @@ Scorpina never escapes. In a trial she gets pulled back into the room if she lea
 | 2 random pieces of the Scorpina armor set | Always (20% chance of all 4) |
 | Scorpina's Sword | 30% |
 
-Every Ranger who helped beat her while morphed gets **500 Ranger EXP** on top of the normal kill EXP. She also counts as a boss for the [Trial of Courage](path-of-the-white-light.md).
+Every Ranger who helped beat her while morphed gets **500 Ranger EXP** on top of the normal kill EXP. She also counts as a boss for the [Trial of Courage](../path-of-the-white-light.md).
 
 <div class="item-cards">
-<div class="item-card"><img src="../../uploads/enemies/scorpina_sword.png" alt=""><span><b>Scorpina's Sword</b><small>8 attack damage, 1.8 attack speed.</small></span></div>
+<div class="item-card"><img src="../../../uploads/enemies/scorpina_sword.png" alt=""><span><b>Scorpina's Sword</b><small>8 attack damage, 1.8 attack speed.</small></span></div>
 </div>
 
 ## Missions and advancements

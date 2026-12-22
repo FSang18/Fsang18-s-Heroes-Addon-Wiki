@@ -26,9 +26,9 @@ Right-click a dial to turn it to the next symbol.
 
 The main fight in the temple. Five waves of Putty Patrollers: 5, 6, 7, 8 and then 10. Bringing friends adds up to 4 more to each wave.
 
-Putties telegraph their big attacks. Watch for the windup and move. More about them on the [Putties](putties.md) page.
+Putties telegraph their big attacks. Watch for the windup and move. More about them on the [Putties](mobs/putties.md) page.
 
-The first time you clear the hall, [Goldar](goldar.md) shows up after the fifth wave. The second seal doesn't break until he's gone. Once all three seals are down he can still come back now and then while you're inside.
+The first time you clear the hall, [Goldar](mobs/goldar.md) shows up after the fifth wave. The second seal doesn't break until he's gone. Once all three seals are down he can still come back now and then while you're inside.
 
 ### Mirror vault
 
@@ -38,7 +38,7 @@ Turn the mirrors to carry the light from the Dragon Crystal to the Seal Stone. R
 
 ## The coin
 
-Once all three seals are broken, [Rita Repulsa](rita-repulsa.md) shows up to guard the coin. Beat her or chase her off, then you can take the Dragon Power Coin from its pedestal. Every player can take one from each temple, unless that has been changed in the [settings](../settings.md).
+Once all three seals are broken, [Rita Repulsa](mobs/rita-repulsa.md) shows up to guard the coin. Beat her or chase her off, then you can take the Dragon Power Coin from its pedestal. Every player can take one from each temple, unless that has been changed in the [settings](../settings.md).
 
 ## Other loot
 
