@@ -16,7 +16,7 @@ Every Ranger starts with the classic suit. You can change how it looks in the Cu
 | Pink | Yes | Yes | No | Yes | Yes | Yes |
 | Black | Yes | Yes | Yes | Yes | Yes | Yes |
 | Green | Yes | No | No | Yes | Yes | Yes |
-| White | No | Yes | Yes | No | Ninja and Alien only | No |
+| White | No | Yes | Yes | Yes | Ninja and Alien only | No |
 
 If your skin uses slim arms, the suit uses slim arms too. You don't have to pick anything for that.
 
@@ -84,9 +84,10 @@ This one isn't a style. You get it by putting a White Coin in your Morpher's [au
 <figure><img src="../uploads/suits/pink_skirt.png" alt="Pink Ranger with the skirt"><figcaption>Pink</figcaption></figure>
 <figure><img src="../uploads/suits/black_skirt.png" alt="Black Ranger with the skirt"><figcaption>Black</figcaption></figure>
 <figure><img src="../uploads/suits/green_skirt.png" alt="Green Ranger with the skirt"><figcaption>Green</figcaption></figure>
+<figure><img src="../uploads/suits/white_skirt.png" alt="White Ranger with the skirt"><figcaption>White</figcaption></figure>
 </div>
 
-Turn on Skirt in the Customization tab. It works with every style and with the Tiger suit, and the Ninja suits get their own version. The White Ranger doesn't have one.
+Turn on Skirt in the Customization tab. It works with every style and with the Tiger suit, and the Ninja suits get their own version. Every Ranger can use it.
 
 ## Female
 

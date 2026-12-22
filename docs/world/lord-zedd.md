@@ -9,11 +9,11 @@ title: "Lord Zedd"
 <figure><img src="../../uploads/enemies/lord_zedd_back.png" alt="Lord Zedd from the back"><figcaption>Back</figcaption></figure>
 </div>
 
-The emperor of evil, and the toughest villain in the mod. He only comes after the White Ranger.
+The emperor of evil, and the toughest villain in the mod. He goes after the White Ranger, and anyone trying to become one.
 
 ## Where you find him
 
-Zedd only shows up for players who have the [White Ranger](../rangers/white-ranger.md) power. On a full moon night in the Overworld, your Communicator chimes and he calls you out. A few seconds later he appears 7 to 12 blocks away.
+Zedd only shows up for players who have the [White Ranger](../rangers/white-ranger.md) power or have started the White Light trials to earn it. On a full moon night in the Overworld, your Communicator chimes and he calls you out. A few seconds later he appears 7 to 12 blocks away.
 
 He can only challenge you once per full moon. If you see the chime, get ready.
 
@@ -65,4 +65,4 @@ Every Ranger who helped beat him while morphed gets **1000 Ranger EXP** on top o
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| Zedd Full Moon Challenge | On | Whether he challenges White Rangers on full moon nights |
+| Zedd Full Moon Challenge | On | Whether he challenges players on full moon nights |
