@@ -57,7 +57,7 @@ Being on a team matters for abilities that help allies. Morphed Rangers count as
 
 ## Charging it
 
-Every mode uses energy, and teleporting uses the most. It holds 5,000. Put it in a Morphin' Energy block along with some furnace fuel to charge it. There are some of these in the lower level of the Command Center.
+Every mode uses energy, and teleporting uses the most. It holds 5,000. To charge it, put it in the right slot of a Power Block and add some furnace fuel. There are some of these in the lower level of the Command Center, and you can craft your own with 6 Iron Ingots, 2 Redstone Dust and a Block of Redstone.
 
 ## Colors
 
