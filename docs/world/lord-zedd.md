@@ -56,6 +56,11 @@ Every Ranger who helped beat him while morphed gets **1000 Ranger EXP** on top o
 <div class="item-card"><img src="../../uploads/enemies/zedd_staff.png" alt=""><span><b>Z-Staff</b><small>9 attack damage, 1.2 attack speed.</small></span></div>
 </div>
 
+## Missions and advancements
+
+- **Face Lord Zedd:** Zordon's mission for the White Ranger after Ground Goldar, once you're level 5. Beat Zedd for 900 EXP.
+- **Full Moon Fight:** the advancement for beating him.
+
 ## Settings
 
 | Setting | Default | What it does |

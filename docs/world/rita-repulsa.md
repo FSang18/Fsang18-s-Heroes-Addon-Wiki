@@ -48,6 +48,11 @@ Every Ranger who helped beat her while morphed gets **750 Ranger EXP** on top of
 <div class="item-card"><img src="../../uploads/enemies/rita_wand.png" alt=""><span><b>Rita's Wand</b><small>6 attack damage, 1.8 attack speed.</small></span></div>
 </div>
 
+## Missions and advancements
+
+- **Repel Rita:** Zordon's mission after Ground Goldar, once you're level 4. Beat Rita for 750 EXP.
+- **What a Headache:** the advancement for beating her.
+
 ## Settings
 
 | Setting | Default | What it does |

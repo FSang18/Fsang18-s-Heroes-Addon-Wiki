@@ -27,7 +27,7 @@ One time challenges that pay EXP. Go back to Zordon to collect it.
 
 ### Field missions
 
-There are 37 field missions and you can have one active at a time. Some only open up after you finish an earlier one or reach a certain level, and each Ranger has one of their own. They pay between 80 and 1200 EXP.
+There are 42 field missions and you can have one active at a time. Some only open up after you finish an earlier one or reach a certain level, and each Ranger has one of their own. They pay between 80 and 1200 EXP.
 
 ## Alpha 5
 

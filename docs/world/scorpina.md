@@ -49,6 +49,11 @@ Every Ranger who helped beat her while morphed gets **500 Ranger EXP** on top of
 <div class="item-card"><img src="../../uploads/enemies/scorpina_sword.png" alt=""><span><b>Scorpina's Sword</b><small>8 attack damage, 1.8 attack speed.</small></span></div>
 </div>
 
+## Missions and advancements
+
+- **Stop Scorpina:** Zordon's mission after Ground Goldar, once you're level 3. Beat Scorpina for 650 EXP.
+- **Sting Operation:** the advancement for beating her.
+
 ## Settings
 
 | Setting | Default | What it does |

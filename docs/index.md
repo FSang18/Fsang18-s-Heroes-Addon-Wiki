@@ -6,7 +6,7 @@ hide:
 
 <div class="hero home-hero" markdown>
 
-<div class="home-logo mm-logo"><img src="uploads/morphers/silver_red.png" alt="Power Morpher"></div>
+<div class="home-logo mm-logo"><img src="uploads/morphers/silver_red.png" alt="Power Morpher" data-coins="6"></div>
 
 # Mighty Morphin' Wiki
 
