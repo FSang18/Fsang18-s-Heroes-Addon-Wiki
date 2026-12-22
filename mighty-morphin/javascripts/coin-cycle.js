@@ -1,22 +1,29 @@
 (function () {
-  var coins = ["red", "blue", "yellow", "pink", "black", "green"];
-  var i = 0;
-  var loaded = false;
-  function preload(imgs) {
-    if (loaded || !imgs.length) return;
-    loaded = true;
+  var order = ["red", "blue", "yellow", "pink", "black", "green", "white"];
+  var step = 0;
+  var cache = {};
+  function url(img, coin) {
+    return img.getAttribute("src").replace(/_[a-z]+\.png$/, "_" + coin + ".png");
+  }
+  function preload(img, count) {
+    for (var c = 0; c < count; c++) {
+      var src = url(img, order[c]);
+      if (!cache[src]) {
+        cache[src] = new Image();
+        cache[src].src = src;
+      }
+    }
+  }
+  function run(advance) {
+    var imgs = document.querySelectorAll("img[data-coins]");
+    if (!imgs.length) return;
+    if (advance) step++;
     imgs.forEach(function (img) {
-      var base = img.getAttribute("src").replace(/_[a-z]+\.png$/, "_");
-      coins.forEach(function (c) { new Image().src = base + c + ".png"; });
+      var count = parseInt(img.getAttribute("data-coins"), 10);
+      preload(img, count);
+      img.setAttribute("src", url(img, order[step % count]));
     });
   }
-  setInterval(function () {
-    var imgs = Array.prototype.slice.call(document.querySelectorAll("img[data-dye]"));
-    if (!imgs.length) return;
-    preload(imgs);
-    i = (i + 1) % coins.length;
-    imgs.forEach(function (img) {
-      img.setAttribute("src", img.getAttribute("src").replace(/_[a-z]+\.png$/, "_" + coins[i] + ".png"));
-    });
-  }, 5000);
+  run(false);
+  setInterval(function () { run(true); }, 2000);
 })();
