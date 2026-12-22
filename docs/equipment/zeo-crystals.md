@@ -21,7 +21,7 @@ Shards can also be found in End City chests, Dino Trial vaults, the Command Cent
 
 ## Zeo tools
 
-<div class="item-row"><img src="../../uploads/zeo/sword.png" alt="Zeo Sword" title="Zeo Sword"><img src="../../uploads/zeo/pickaxe.png" alt="Zeo Pickaxe" title="Zeo Pickaxe"><img src="../../uploads/zeo/axe.png" alt="Zeo Axe" title="Zeo Axe"><img src="../../uploads/zeo/shovel.png" alt="Zeo Shovel" title="Zeo Shovel"><img src="../../uploads/zeo/hoe.png" alt="Zeo Hoe" title="Zeo Hoe"></div>
+<div class="item-row"><img src="../../uploads/zeo/sword.png" alt="Zeo Sword" title="Zeo Sword"><img src="../../uploads/zeo/pickaxe.png" alt="Zeo Pickaxe" title="Zeo Pickaxe"><img src="../../uploads/zeo/axe.png" alt="Zeo Axe" title="Zeo Axe"><img src="../../uploads/zeo/shovel.png" alt="Zeo Shovel" title="Zeo Shovel"><img src="../../uploads/zeo/hoe.png" alt="Zeo Hoe" title="Zeo Hoe"><img src="../../uploads/zeo/spear.png" alt="Zeo Spear" title="Zeo Spear"></div>
 
 Crafted like any other tools, with Blocks of Zeo Crystal and sticks. They mine and hit like netherite, last twice as long and don't burn in lava. You repair them with shards.
 

@@ -53,6 +53,16 @@ Every monster drops a pile of materials that fit the mob it was made from. Every
 | [The Endertaker](endertaker.md) | Enderman | 600 |
 | [Sir Wilts-a-Lot](sir-wilts-a-lot.md) | Wither skeleton | 700 |
 
+## Missions and advancements
+
+- **Monster Hunt:** Zordon's mission after Ground Goldar, once you're level 2. Defeat a monster for 600 EXP.
+- **Find the Weak Spot:** his mission after Monster Hunt. Use a monster's weakness 3 times for 500 EXP.
+- **Monster of the Week:** the advancement for beating your first one.
+- **I Know Your Weakness:** the advancement for using the weakness of all seven.
+- **Make My Monster Shrink:** the advancement for beating all seven.
+
+Everyone who fought the monster gets credit for beating it, not just whoever lands the last hit. Using a weakness only counts for the player who did it, except for Beehemoth's smoke, which counts for everyone in the fight.
+
 ## Settings
 
 | Setting | Default | What it does |
