@@ -34,6 +34,7 @@ You can change these from the Mods menu, under FSang18's Mighty Morphin' and the
 | --- | --- | --- |
 | Putty Patrols | On | Whether [Putty patrols](world/putties.md#patrols) can show up in the Overworld |
 | Goldar Patrol Chance | 1% | Chance a Putty patrol is led by [Goldar](world/goldar.md) |
+| Z-Putty Patrol Chance | 33% | Chance a Putty patrol is all [Z-Putties](world/z-putties.md) once you've beaten Rita. 0 turns it off |
 | Goldar Revisit Chance | 3% | Chance each minute Goldar comes back to a temple you've already beaten. 0 turns it off |
 | Goldar Grow Chance | 5% | Chance Rita makes Goldar grow instead of letting you beat him |
 

@@ -48,6 +48,8 @@ They don't show up near villages or on Peaceful. They follow the same game rule 
 
 Every so often a patrol is led by [Goldar](goldar.md) instead of a Commander. If you're carrying a Communicator, Zordon warns you when that happens.
 
+Once you've beaten Rita, some patrols are made up of Lord Zedd's [Z-Putties](z-putties.md) instead.
+
 ## Missions and advancements
 
 After Zordon's **First Patrol** mission he gives you **Clay Breakers**: beat 10 Putty Patrollers. After that, **Putty Sweep** (beat 6) can come up as a daily order, and the next step is [Ground Goldar](goldar.md#missions-and-advancements).

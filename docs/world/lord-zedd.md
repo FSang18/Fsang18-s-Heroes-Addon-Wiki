@@ -37,7 +37,7 @@ He's a bit taller than you.
 
 ## Second phase
 
-At half health he gets angry. Every move winds up faster and comes back sooner.
+At half health he gets angry. Every move winds up faster and comes back sooner, and he calls 2 [Z-Putties](z-putties.md) to help him. He only does that once per fight.
 
 ## He doesn't run
 

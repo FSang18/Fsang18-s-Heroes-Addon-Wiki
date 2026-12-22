@@ -5,8 +5,8 @@ title: "Rita Repulsa"
 # Rita Repulsa
 
 <div class="suit-row">
-<figure><img src="../../uploads/enemies/rita.png" alt="Rita Repulsa from the front"><figcaption>Front</figcaption></figure>
-<figure><img src="../../uploads/enemies/rita_back.png" alt="Rita Repulsa from the back"><figcaption>Back</figcaption></figure>
+<figure style="width:7.4rem"><img src="../../uploads/enemies/rita.png" alt="Rita Repulsa from the front"><figcaption>Front</figcaption></figure>
+<figure style="width:7.4rem"><img src="../../uploads/enemies/rita_back.png" alt="Rita Repulsa from the back"><figcaption>Back</figcaption></figure>
 </div>
 
 The witch behind the Putties, Goldar and the Temple of Repulsa. She's a boss with her own health bar. She never fights up close, so expect to chase her.
@@ -50,8 +50,8 @@ Every Ranger who helped beat her while morphed gets **750 Ranger EXP** on top of
 
 ## Missions and advancements
 
-- **Repel Rita:** Zordon's mission after Ground Goldar, once you're level 4. Beat Rita for 750 EXP.
-- **What a Headache:** the advancement for beating her.
+- **Repel Rita:** Zordon's mission after Ground Goldar, once you're level 4. Beat Rita for 750 EXP. It opens up [Break the Z](z-putties.md#missions-and-advancements).
+- **What a Headache:** the advancement for beating her. After this, [Z-Putties](z-putties.md) can show up in patrols.
 
 ## Settings
 

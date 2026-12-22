@@ -15,4 +15,5 @@ title: "World"
 <a class="item-card" href="rita-repulsa/"><img src="../uploads/enemies/rita_egg.png" alt=""><span><b>Rita Repulsa</b><small>Guards the Dragon Coin.</small></span></a>
 <a class="item-card" href="scorpina/"><img src="../uploads/enemies/scorpina_egg.png" alt=""><span><b>Scorpina</b><small>Waits in Ominous Dino Trials.</small></span></a>
 <a class="item-card" href="lord-zedd/"><img src="../uploads/enemies/lord_zedd_egg.png" alt=""><span><b>Lord Zedd</b><small>Hunts the White Ranger.</small></span></a>
+<a class="item-card" href="z-putties/"><img src="../uploads/enemies/z_putty_egg.png" alt=""><span><b>Z-Putties</b><small>Zedd's tougher Putties. Aim for the Z.</small></span></a>
 </div>
