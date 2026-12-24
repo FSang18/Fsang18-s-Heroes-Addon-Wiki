@@ -8,6 +8,8 @@ title: "Blade Blaster"
 
 Every Ranger can use the Blade Blaster. It costs 1 skill point and you need it before you can buy your signature weapon. Crouch and right-click to switch between its two modes.
 
+Once it's unlocked, it sits in your holster whenever you aren't holding it. The holster turns gold while you're wearing the Dragon Shield. Ninja suits don't have a holster.
+
 ## Blaster mode
 
 Hold left-click to aim and right-click to fire. Each shot does 4 damage and marks whatever it hits for 6 seconds. A small icon in your Ranger's color shows up above a marked enemy.
