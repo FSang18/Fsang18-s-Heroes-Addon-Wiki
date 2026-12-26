@@ -91,7 +91,7 @@ Turn on Skirt in the Customization tab. It works with every style and with the T
 
 ## Female
 
-Pick Female in the Customization tab to give the chest piece a female shape. It works with every style, the Tiger suit and the Dragon Shield. The White Ranger only has it on the Ninja and Alien suits.
+Pick Female in the Customization tab to give the chest piece a female shape. It works with every style, the Tiger suit and the Dragon Shield.
 
 ## Battle damage
 
