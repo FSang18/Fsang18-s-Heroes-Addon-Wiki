@@ -29,7 +29,7 @@ There is a second, smaller slot in the corner of the Morpher. A Green or White C
 
 ### Green Coin augment { #green-coin-augment }
 
-<div class="item-row named"><figure><img src="../../uploads/morphers/gold_red.png" alt="Red" title="Red"><figcaption>Red</figcaption></figure><figure><img src="../../uploads/morphers/gold_blue.png" alt="Blue" title="Blue"><figcaption>Blue</figcaption></figure><figure><img src="../../uploads/morphers/gold_yellow.png" alt="Yellow" title="Yellow"><figcaption>Yellow</figcaption></figure><figure><img src="../../uploads/morphers/gold_pink.png" alt="Pink" title="Pink"><figcaption>Pink</figcaption></figure><figure><img src="../../uploads/morphers/gold_black.png" alt="Black" title="Black"><figcaption>Black</figcaption></figure><figure><img src="../../uploads/morphers/gold_green.png" alt="Green" title="Green"><figcaption>Green</figcaption></figure></div>
+<div class="item-row named"><figure><img src="../../uploads/morphers/gold_red.png" alt="Gold Morpher" title="Gold Morpher"><figcaption>Gold Morpher</figcaption></figure></div>
 
 Turns the Morpher gold and gives you the **Dragon Shield**.
 
