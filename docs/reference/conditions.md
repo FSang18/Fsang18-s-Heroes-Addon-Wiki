@@ -6,7 +6,7 @@ title: Conditions
 
 <p class="argon-intro">Conditions are checks that return true or false. They are used in ability states, targets, visibility rules and anywhere else a condition is accepted. Every condition that comes with Argon is listed below.</p>
 
-<p class="argon-count">64 listed &middot; Argon 1.2.3</p>
+<p class="argon-count">65 listed &middot; Argon 1.2.31</p>
 
 ### Ability Bar Active {#argonability_bar_active}
 
@@ -366,6 +366,18 @@ title: Conditions
 
 ---
 
+### Dome Broken {#argondome_broken}
+
+<div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:dome_broken</code></div>
+
+<div class="argon-desc">True for the break_lockout time after the referenced argon:dome has broken. Put it inside palladium:not to lock the dome out.</div>
+
+=== "Settings"
+
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The dome ability to check.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
+
+---
+
 ### Durability {#argondurability}
 
 <div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:durability</code></div>
@@ -478,7 +490,7 @@ title: Conditions
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The grapple ability to check (argon:grapple or palladium:grapple).</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>mode</code></td><td><code>block</code><br><code>entity</code><br><code>either</code></td><td>Which kind of grapple to check for.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">EITHER</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The grapple ability to check (argon:grapple or palladium:grapple).</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>mode</code></td><td><code>block</code><br><code>entity</code><br><code>either</code></td><td>Which kind of grapple to check for.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">either</td></tr></tbody></table></div>
 
 === "Example"
 
@@ -603,7 +615,7 @@ title: Conditions
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>power</code></td><td>Power ID(s) / Tag</td><td>The power(s) to check for, given as explicit power IDs, a tag ("#namespace:tag"), or a mix of both.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>mode</code></td><td><code>include</code><br><code>exclude</code></td><td>Whether a matching power must be present ("include") or absent ("exclude").</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">INCLUDE</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>power</code></td><td>Power ID(s) / Tag</td><td>The power(s) to check for, given as explicit power IDs, a tag ("#namespace:tag"), or a mix of both.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>mode</code></td><td><code>include</code><br><code>exclude</code></td><td>Whether a matching power must be present ("include") or absent ("exclude").</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">include</td></tr></tbody></table></div>
 
 === "Example"
 
@@ -669,7 +681,7 @@ title: Conditions
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>modification</code></td><td>String</td><td>The id of the suit modification (the file name under data/<namespace>/argon/suit_modification/).</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>suit</code></td><td>String</td><td>The id of a Palladium suit set the worn suit has to be; any suit when left out.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback"></td></tr><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>Check the item worn or held in this slot instead of a suit (for modules installed on a device item in the Modify tab).</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">chest</td></tr><tr><td><code>min_level</code></td><td>Integer</td><td>For modules that can be installed several times: the lowest level that counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">1</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>modification</code></td><td>String</td><td>The id of the suit modification (the file name under data/<namespace>/argon/suit_modification/).</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>suit</code></td><td>String</td><td>The id of a Palladium suit set the worn suit has to be. Any suit when left out.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback"></td></tr><tr><td><code>slot</code></td><td><code>mainhand</code><br><code>offhand</code><br><code>head</code><br><code>chest</code><br><code>legs</code><br><code>feet</code><br><code>body</code><br><code>curios:head</code><br><code>curios:necklace</code></td><td>Check the item worn or held in this slot instead of a suit (for modules installed on a device item in the Modify tab).</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">chest</td></tr><tr><td><code>min_level</code></td><td>Integer</td><td>For modules that can be installed several times: the lowest level that counts.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">1</td></tr></tbody></table></div>
 
 === "Example"
 
@@ -1000,7 +1012,7 @@ title: Conditions
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>entity_filter</code></td><td><code>living</code><br><code>non_living</code><br><code>all</code></td><td>Which kinds of entities count: 'living' for players/mobs, 'non_living' for everything else.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">ALL</td></tr><tr><td><code>radius</code></td><td>Double</td><td>How far from the entity to search.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>powers</code></td><td><em>Power Requirement</em>,<br><em>Power Requirement</em>[]</td><td>Restricts which entities count based on the powers they hold. Each entry lists a "power" (an explicit power id, a power tag ("#namespace:tag"), or a mix of both) and an optional "mode" - "include" (default) requires at least one matching power to be present, "exclude" requires all of them to be absent; an entity only counts if it satisfies every entry. Non-living entities never satisfy an "include" entry. Leave unset (the default) to not filter by power at all.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>entity_filter</code></td><td><code>living</code><br><code>non_living</code><br><code>all</code></td><td>Which kinds of entities count: 'living' for players/mobs, 'non_living' for everything else.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">all</td></tr><tr><td><code>radius</code></td><td>Double</td><td>How far from the entity to search.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>powers</code></td><td><em>Power Requirement</em>,<br><em>Power Requirement</em>[]</td><td>Restricts which entities count based on the powers they hold. Each entry lists a "power" (an explicit power id, a power tag ("#namespace:tag"), or a mix of both) and an optional "mode" - "include" (default) requires at least one matching power to be present, "exclude" requires all of them to be absent. An entity only counts if it satisfies every entry. Non-living entities never satisfy an "include" entry. Leave unset (the default) to not filter by power at all.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">/</td></tr></tbody></table></div>
 
     <p class="argon-nested"><code>powers</code> (Power Requirement)</p>
 
@@ -1339,7 +1351,7 @@ title: Conditions
 
 <div class="argon-meta"><span class="argon-meta-label">ID</span><code class="argon-id" title="Click to copy">argon:weather</code></div>
 
-<div class="argon-desc">Passes while the world the entity is in has the given weather. Only the real world weather counts; local storms made by abilities do not change it.</div>
+<div class="argon-desc">Passes while the world the entity is in has the given weather. Only the real world weather counts. Local storms made by abilities do not change it.</div>
 
 === "Settings"
 

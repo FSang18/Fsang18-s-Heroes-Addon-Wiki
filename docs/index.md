@@ -12,7 +12,7 @@ hide:
 
 <p class="home-tag">A library mod for Palladium on Minecraft 26.1.2</p>
 
-<p class="home-tag">Covers Argon 1.2.3</p>
+<p class="home-tag">Covers Argon 1.2.31</p>
 
 <p class="home-blurb">Argon helps pack developers increase what they can make. It adds abilities, conditions, render types and whole systems to Palladium, so advanced powers can be built in plain JSON without writing any Java.</p>
 
@@ -35,7 +35,7 @@ Argon only holds features that are not part of Palladium. Anything added to Pall
 
 ## Requirements
 
-Minecraft 26.1.2 with NeoForge, Palladium 26.1.2 and Curios API. Argon does nothing on its own, so players usually install it because a pack requires it.
+Minecraft 26.1.2 with NeoForge, Palladium 26.1.2, Player Animation Library 1.3.1 or newer and Curios API. Argon does nothing on its own, so players usually install it because a pack requires it.
 
 ## Explore the wiki
 

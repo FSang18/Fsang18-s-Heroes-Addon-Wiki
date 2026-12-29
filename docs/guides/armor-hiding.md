@@ -25,6 +25,8 @@ One equipment slot or a list of them (`head`, `chest`, `legs`, `feet` and the ot
 }
 ```
 
+When two pieces should be hidden, list both slots. A layer only cuts into the slots in its own `hide_armor_slots`, so a hood set to `head` never clears pixels from a chestplate.
+
 ## hide_armor_overlap
 
 Used with `hide_armor_slots`. Instead of removing the whole outer shell, only the pixels this layer covers are cleared.

@@ -43,6 +43,22 @@ Several things can try to bend gravity at once, so each one is a source with a p
 
 Surface-walking abilities such as Wall Crawling sit at a lower priority than temporary effects, and commands sit highest.
 
+## Gravity Field
+
+`argon:gravity_field` changes the gravity strength of living entities around the user while it is on. The user scrolls to pick a level, from 0.05x to 4x by default. Above 1x, targets on the ground are slowed and targets in the air are pulled down. The user, their pets, teammates, spectators and creative players are skipped.
+
+```json
+{
+  "type": "argon:gravity_field",
+  "radius": 10,
+  "levels": [0.25, 1.0, 2.0, 4.0],
+  "default_level": 1,
+  "resistant": "#c:bosses"
+}
+```
+
+See [Abilities](../reference/abilities.md) for every setting.
+
 ## Commands
 
 Needs permission level 2. Each command takes an optional player list and defaults to you.

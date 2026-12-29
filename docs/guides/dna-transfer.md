@@ -209,6 +209,17 @@ This super soldier serum works well with a strong enough Vita Ray effect, may tu
 
 A transfer costs 2,000 FE to start plus 30 FE a tick (5,000 FE in all over 100 ticks). A power can set its own numbers with `energy_cost_to_start`, `energy_cost_per_tick` and `processing_ticks` in its transfer file. Set both costs to 0 and that power needs no energy at all.
 
+## Faster transfers
+
+The `argon:dna_processing_speed` ability makes transfers run faster for transfers the user starts or undergoes. `speed_multiplier` sets how many times faster, and the energy used in total stays about the same. If both people have it, the higher one counts.
+
+```json
+{
+  "type": "argon:dna_processing_speed",
+  "speed_multiplier": 1.5
+}
+```
+
 ## Power Block
 
 The Power Block (id `argon:dna_transfer_power_block`) stores the energy (FE) the machine runs on. Cables and generators can fill it from any side, and nothing can pull energy back out through them.

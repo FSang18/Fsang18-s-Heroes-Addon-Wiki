@@ -4,7 +4,7 @@ title: Commands
 
 # Commands
 
-Every Argon command starts with `/argon` and needs permission level 2. Where a command takes `[targets]`, leaving it out uses yourself.
+Argon's commands start with `/argon` and need permission level 2, apart from [team invites](#team-invites). Where a command takes `[targets]`, leaving it out uses yourself.
 
 ## Grant
 
@@ -59,3 +59,12 @@ Reads and changes the growth stored by a Time Growth ability.
 | Command | What it does |
 |---|---|
 | `/argon dna_vial <player> <power>` | Gives the player a filled DNA vial of a power that is registered for the [DNA Transfer Station](../guides/dna-transfer.md). |
+
+## Team invites
+
+These need no permission level and answer an invite to a team. The invite message in chat also has Accept and Decline buttons.
+
+| Command | What it does |
+|---|---|
+| `/teaminvite accept` | Joins the team you were invited to. |
+| `/teaminvite decline` | Turns the invite down. |

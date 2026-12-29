@@ -49,6 +49,10 @@ Argon ships these tags so packs can adjust its behavior by adding or removing en
 | `argon:stagger_immune` | Entity type | Creatures that can't be staggered. |
 | `argon:stagger_reduced` | Entity type | Creatures staggered less. |
 | `argon:karma_boss`, `argon:karma_dangerous`, `argon:karma_exempt` | Entity type | How killing a creature changes karma. |
+| `argon:karma_civilians` | Entity type | Creatures that count like villagers for karma. |
+| `argon:karma_villages` | Structure | Structures that count as villages for karma. |
+| `argon:village_heart` | Block | Blocks that count like a village bell. Breaking one in a village costs more karma. |
+| `argon:village_property` | Block | Extra blocks that cost karma to break in a village. |
 | `argon:beam_unmeltable` | Block | Blocks that beams can't melt. |
 | `argon:mineable/hammer` | Block | Blocks hammers mine efficiently. |
 | `argon:hammers` | Item | Items that count as hammers. Empty until a pack adds its own. |

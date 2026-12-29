@@ -77,6 +77,7 @@ Slots are on the left. Color pickers and buttons share a panel on the right, und
 | `slots` | The item's slots. | No | Empty |
 | `toggles` | The item's buttons. | No | Empty |
 | `colors` | The item's color pickers. | No | Empty |
+| `item_preview` | `true` shows the item itself in the preview instead of your player. Scroll to zoom. | No | `false` |
 | `replace` | `true` throws away what earlier files defined for the item. | No | `false` |
 | `priority` | Files with a higher number are applied later. | No | `0` |
 
@@ -163,8 +164,9 @@ An option button that depends on exactly one other button has no dial of its own
 | `title` | The name shown above the sliders when there are several pickers. | Yes | |
 | `component` | The data component the color is written to. It has to accept a number, or be `minecraft:dyed_color`. | Yes | |
 | `requires` | Slot IDs that must be filled for the picker to appear. Emptying one removes the color. | No | Empty |
+| `requires_options` | Option buttons that have to be on certain choices for the picker to show, the same as on buttons. While it is hidden the item goes back to its normal color so matching items still stack. | No | Empty |
 
-The player picks a color with the red, green and blue sliders or types a hex code.
+The player picks a color with the red, green and blue sliders or types a hex code. The Default button puts every color on the item back to how it came.
 
 ## Functions that work here
 

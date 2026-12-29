@@ -6,7 +6,7 @@ title: Values
 
 <p class="argon-intro">Values are numbers, text or colors that are calculated while the game runs, so a setting can follow a level, a dial, a stat or any other changing source instead of staying fixed.</p>
 
-<p class="argon-count">6 listed &middot; Argon 1.2.3</p>
+<p class="argon-count">6 listed &middot; Argon 1.2.31</p>
 
 ### Ability Bar Slot {#argonability_bar_slot}
 
@@ -66,7 +66,7 @@ title: Values
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The flight speed adjuster ability whose dial to follow.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>base</code></td><td>Double</td><td>The speed with the dial at zero; the dial's bonus is added to this.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0.0</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>ability</code></td><td>Ability Reference</td><td>The flight speed adjuster ability whose dial to follow.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>base</code></td><td>Double</td><td>The speed with the dial at zero. The dial's bonus is added to this.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0.0</td></tr></tbody></table></div>
 
 === "Example"
 
@@ -137,7 +137,7 @@ title: Values
 
 === "Settings"
 
-    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>value</code></td><td>(Dynamic) Value</td><td>The value to follow.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>speed</code></td><td>Double</td><td>How far it moves towards a higher value each second, in the wrapped value's own unit.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>fall_speed</code></td><td>Double</td><td>How far it moves towards a lower value each second; the same as "speed" if left out.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0.0</td></tr></tbody></table></div>
+    <div class="argon-table-wrap"><table class="argon-fields"><thead><tr><th>Key</th><th>Type</th><th>Description</th><th>Required</th><th>Fallback</th></tr></thead><tbody><tr><td><code>value</code></td><td>(Dynamic) Value</td><td>The value to follow.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>speed</code></td><td>Double</td><td>How far it moves towards a higher value each second, in the wrapped value's own unit.</td><td class="argon-center"><span class="argon-yes">&#10003;</span></td><td class="argon-fallback">/</td></tr><tr><td><code>fall_speed</code></td><td>Double</td><td>How far it moves towards a lower value each second. The same as "speed" if left out.</td><td class="argon-center"><span class="argon-no">&#10007;</span></td><td class="argon-fallback">0.0</td></tr></tbody></table></div>
 
 === "Example"
 

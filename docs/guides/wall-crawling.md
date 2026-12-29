@@ -48,6 +48,9 @@ These properties belong to the directional gravity mode. Where one is not set it
 | `preserve_surface_momentum` | `true` | Keep speed through a turn. |
 | `surface_speed_multiplier` | `1.0` | Extra multiplier on speed along the surface. |
 | `allow_surface_sprinting` | `true` | |
+| `allow_surface_running` | `true` | `false` means sprinting never stands a crawl sized player up into a run on a wall or ceiling. Use it with `crawl_when_not_sprinting`. |
+| `ceiling_speed_multiplier` | `1.0` | Multiplies the crawl speed while on a ceiling. |
+| `wall_jump_upward` | `0` | Extra upward push when jumping off a wall. |
 | `play_running_animation` | `true` | Sprinting along a wall or ceiling plays the running animation (legs and arms swinging). Vanilla only starts it from how far you move across the ground, which is nothing while climbing. Only while sprinting. |
 | `crawl_when_not_sprinting` | `false` | On a wall or ceiling the player is crawl-sized (vanilla crawling pose, a 0.6 block hitbox that fits one-block gaps) unless sprinting. Sprinting stands them back up as far as there is room. The server applies the same rule, so both use the same hitbox. |
 | `view_orientation` | `relative` | `relative`: a turn keeps the same look angles in the new gravity. `world`: it keeps the same point in the world. |

@@ -10,9 +10,10 @@ Argon is a library mod for [Palladium](https://docs-preview.threetag.net/docs/in
 
 - Minecraft 26.1.2 with NeoForge.
 - The Palladium mod. Argon needs it and does nothing without it.
+- The Player Animation Library mod (1.3.1 or newer) and the Curios API.
 - The Argon mod file, placed in the `mods` folder next to Palladium.
 
-Argon 1.1.33 is built for Palladium Preview `474cd42`. Update Argon whenever you update to that preview or a newer one, since Argon 1.1.2 doesn't work with it.
+Argon 1.2.31 is built for Palladium Preview `56c09b7`. Update Argon whenever you update Palladium, since older versions of Argon do not work properly with this preview.
 
 ## Using Argon in a power
 

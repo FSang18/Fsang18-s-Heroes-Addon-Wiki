@@ -179,6 +179,19 @@ While tilted, banking, `flight_speed_forward`, `flight_speed_sideways` and `flig
 
 Diving and landing still go by the world: looking steeply down is a dive however the view is rolled, and a loop low over the ground can start a landing.
 
+## Swimming flight
+
+With `"water_bound": true`, `argon:free_flight` becomes a swimming flight. It only lasts while in water, never lands or stops on touching the ground, and keeps capped momentum when it breaks the surface.
+
+```json
+{
+    "type": "argon:free_flight",
+    "profile": "natural",
+    "water_bound": true,
+    "speed": 1.2
+}
+```
+
 ## Landing
 
 Controlled flight lands by itself when the player is dropping towards the ground, the way `palladium:flight` does, but the touchdown is now controlled. Landing starts when the player is dropping more than they are travelling sideways, within a few blocks of a surface (along their own down when gravity is turned), and not faster than `landing_speed_threshold`.
