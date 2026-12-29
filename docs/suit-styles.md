@@ -33,6 +33,17 @@ If your skin uses slim arms, the suit uses slim arms too. You don't have to pick
 
 Available for Red, Blue, Yellow, Pink, Black and Green.
 
+The suit pieces in your inventory change to match:
+
+<div class="item-row named suit-icons">
+<figure><img src="../uploads/suit-icons/red_prime.png" alt="Red Ranger Prime suit items"><figcaption>Red</figcaption></figure>
+<figure><img src="../uploads/suit-icons/blue_prime.png" alt="Blue Ranger Prime suit items"><figcaption>Blue</figcaption></figure>
+<figure><img src="../uploads/suit-icons/yellow_prime.png" alt="Yellow Ranger Prime suit items"><figcaption>Yellow</figcaption></figure>
+<figure><img src="../uploads/suit-icons/pink_prime.png" alt="Pink Ranger Prime suit items"><figcaption>Pink</figcaption></figure>
+<figure><img src="../uploads/suit-icons/black_prime.png" alt="Black Ranger Prime suit items"><figcaption>Black</figcaption></figure>
+<figure><img src="../uploads/suit-icons/green_prime.png" alt="Green Ranger Prime suit items"><figcaption>Green</figcaption></figure>
+</div>
+
 ## Ninja
 
 <div class="suit-row">
@@ -46,6 +57,17 @@ Available for Red, Blue, Yellow, Pink, Black and Green.
 
 Available for Red, Blue, Yellow, Pink, Black and White. Press the same key you use to open a helmet to swap the hood for a headband.
 
+The suit pieces in your inventory change to match:
+
+<div class="item-row named suit-icons">
+<figure><img src="../uploads/suit-icons/red_ninja.png" alt="Red Ranger Ninja suit items"><figcaption>Red</figcaption></figure>
+<figure><img src="../uploads/suit-icons/blue_ninja.png" alt="Blue Ranger Ninja suit items"><figcaption>Blue</figcaption></figure>
+<figure><img src="../uploads/suit-icons/yellow_ninja.png" alt="Yellow Ranger Ninja suit items"><figcaption>Yellow</figcaption></figure>
+<figure><img src="../uploads/suit-icons/pink_ninja.png" alt="Pink Ranger Ninja suit items"><figcaption>Pink</figcaption></figure>
+<figure><img src="../uploads/suit-icons/black_ninja.png" alt="Black Ranger Ninja suit items"><figcaption>Black</figcaption></figure>
+<figure><img src="../uploads/suit-icons/white_ninja.png" alt="White Ranger Ninja suit items"><figcaption>White</figcaption></figure>
+</div>
+
 ## Alien
 
 <div class="suit-row">
@@ -57,6 +79,16 @@ Available for Red, Blue, Yellow, Pink, Black and White. Press the same key you u
 </div>
 
 Available for Red, Blue, Yellow, Black and White.
+
+The suit pieces in your inventory change to match:
+
+<div class="item-row named suit-icons">
+<figure><img src="../uploads/suit-icons/red_alien.png" alt="Red Ranger Alien suit items"><figcaption>Red</figcaption></figure>
+<figure><img src="../uploads/suit-icons/blue_alien.png" alt="Blue Ranger Alien suit items"><figcaption>Blue</figcaption></figure>
+<figure><img src="../uploads/suit-icons/yellow_alien.png" alt="Yellow Ranger Alien suit items"><figcaption>Yellow</figcaption></figure>
+<figure><img src="../uploads/suit-icons/black_alien.png" alt="Black Ranger Alien suit items"><figcaption>Black</figcaption></figure>
+<figure><img src="../uploads/suit-icons/white_alien.png" alt="White Ranger Alien suit items"><figcaption>White</figcaption></figure>
+</div>
 
 ## Unlocking Prime, Ninja and Alien
 
