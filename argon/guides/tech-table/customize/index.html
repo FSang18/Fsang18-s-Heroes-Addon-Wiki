@@ -1437,6 +1437,12 @@
 <td>Empty</td>
 </tr>
 <tr>
+<td><code>item_preview</code></td>
+<td><code>true</code> shows the item itself in the preview instead of your player. Scroll to zoom.</td>
+<td>No</td>
+<td><code>false</code></td>
+</tr>
+<tr>
 <td><code>replace</code></td>
 <td><code>true</code> throws away what earlier files defined for the item.</td>
 <td>No</td>
@@ -1684,9 +1690,15 @@
 <td>No</td>
 <td>Empty</td>
 </tr>
+<tr>
+<td><code>requires_options</code></td>
+<td>Option buttons that have to be on certain choices for the picker to show, the same as on buttons. While it is hidden the item goes back to its normal color so matching items still stack.</td>
+<td>No</td>
+<td>Empty</td>
+</tr>
 </tbody>
 </table>
-<p>The player picks a color with the red, green and blue sliders or types a hex code.</p>
+<p>The player picks a color with the red, green and blue sliders or types a hex code. The Default button puts every color on the item back to how it came.</p>
 <h2 id="functions-that-work-here">Functions that work here</h2>
 <p>Customize files can use <code>argon:set_component</code>, <code>argon:copy_component</code>, <code>argon:item_id_to_component</code>, <code>argon:add_power</code>, <code>argon:attribute_modifier</code> and <code>argon:tooltip</code>. The capacity, number and custom value effects only work on <a href="../modules/">modules</a>, and a file that uses one in a slot is rejected with an error in the log.</p>
 <h2 id="reading-slots-in-a-power">Reading slots in a power</h2>

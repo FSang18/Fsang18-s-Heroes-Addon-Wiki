@@ -655,6 +655,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#faster-transfers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Faster transfers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#power-block" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1161,6 +1172,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#faster-transfers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Faster transfers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#power-block" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1522,6 +1544,13 @@
 <p><a href="../../reference/conditions/#argoneffect_amplifier"><code>argon:effect_amplifier</code></a> checks the level of an effect, where an amplifier of 0 is level I.</p>
 <h2 id="transfer-cost">Transfer cost</h2>
 <p>A transfer costs 2,000 FE to start plus 30 FE a tick (5,000 FE in all over 100 ticks). A power can set its own numbers with <code>energy_cost_to_start</code>, <code>energy_cost_per_tick</code> and <code>processing_ticks</code> in its transfer file. Set both costs to 0 and that power needs no energy at all.</p>
+<h2 id="faster-transfers">Faster transfers</h2>
+<p>The <code>argon:dna_processing_speed</code> ability makes transfers run faster for transfers the user starts or undergoes. <code>speed_multiplier</code> sets how many times faster, and the energy used in total stays about the same. If both people have it, the higher one counts.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">{</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="w">  </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:dna_processing_speed"</span><span class="p">,</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="w">  </span><span class="nt">"speed_multiplier"</span><span class="p">:</span><span class="w"> </span><span class="mf">1.5</span>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="p">}</span>
+</code></pre></div>
 <h2 id="power-block">Power Block</h2>
 <p>The Power Block (id <code>argon:dna_transfer_power_block</code>) stores the energy (FE) the machine runs on. Cables and generators can fill it from any side, and nothing can pull energy back out through them.</p>
 <p>Right-click it for its screen: an energy bar, a <strong>charge from</strong> slot on the left (an item that holds energy, such as a battery, is emptied into the block) and a <strong>charge to</strong> slot on the right (an item that takes energy is charged from the block), up to 2,000 FE a tick each. Any item that can hold energy works, including Argon's energy items. A <strong>fuel</strong> slot in the middle burns anything a furnace burns into energy: 40 FE for every tick of the item's burn time (so a piece of coal gives 64,000 FE). It only burns while the buffer has room for the energy, so nothing is wasted.</p>

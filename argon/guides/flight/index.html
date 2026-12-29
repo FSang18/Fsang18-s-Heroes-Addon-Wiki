@@ -660,6 +660,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#swimming-flight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Swimming flight
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#landing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1283,6 +1294,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#swimming-flight" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Swimming flight
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#landing" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1667,6 +1689,15 @@
 <h3 id="free-flight-and-the-rest-of-the-game">Free flight and the rest of the game</h3>
 <p>While tilted, banking, <code>flight_speed_forward</code>, <code>flight_speed_sideways</code> and <code>flight_yaw_delta</code> are measured in the view's own frame, so they mean the same upside down as upright. Argon cloth capes behave relative to the tilted body: their gravity stays towards the feet, so they do not fall towards the head when upside down or whip when a loop flips the facing. While an orientation is held in a hover, capes instead use real gravity and drift towards the ground.</p>
 <p>Diving and landing still go by the world: looking steeply down is a dive however the view is rolled, and a loop low over the ground can start a landing.</p>
+<h2 id="swimming-flight">Swimming flight</h2>
+<p>With <code>"water_bound": true</code>, <code>argon:free_flight</code> becomes a swimming flight. It only lasts while in water, never lands or stops on touching the ground, and keeps capped momentum when it breaks the surface.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"argon:free_flight"</span><span class="p">,</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"profile"</span><span class="p">:</span><span class="w"> </span><span class="s2">"natural"</span><span class="p">,</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">"water_bound"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="nt">"speed"</span><span class="p">:</span><span class="w"> </span><span class="mf">1.2</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="p">}</span>
+</code></pre></div>
 <h2 id="landing">Landing</h2>
 <p>Controlled flight lands by itself when the player is dropping towards the ground, the way <code>palladium:flight</code> does, but the touchdown is now controlled. Landing starts when the player is dropping more than they are travelling sideways, within a few blocks of a surface (along their own down when gravity is turned), and not faster than <code>landing_speed_threshold</code>.</p>
 <table>
@@ -1768,16 +1799,16 @@
 <h2 id="previewing-flight-poses">Previewing flight poses</h2>
 <p>A pack that lets players pick a flight pose in Palladium's customization menu can show the player in that pose there. Give the customization a preview file:</p>
 <p><code>assets/&lt;namespace&gt;/argon/preview_poses/&lt;customization path&gt;.json</code></p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nt">"animation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.arms_forward"</span><span class="p">,</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="nt">"head_pitch"</span><span class="p">:</span><span class="w"> </span><span class="mi">-35</span><span class="p">,</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">    </span><span class="nt">"grid_rotation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">-25</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">    </span><span class="nt">"grid_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.8</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">    </span><span class="nt">"preview_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.7</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nt">"item_animations"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">        </span><span class="nt">"example:war_hammer"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.hammer"</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="p">}</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">}</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">    </span><span class="nt">"animation"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.arms_forward"</span><span class="p">,</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">    </span><span class="nt">"head_pitch"</span><span class="p">:</span><span class="w"> </span><span class="mi">-35</span><span class="p">,</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">    </span><span class="nt">"grid_rotation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">-25</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">    </span><span class="nt">"grid_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.8</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">    </span><span class="nt">"preview_translation"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mf">-0.7</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">],</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">    </span><span class="nt">"item_animations"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">        </span><span class="nt">"example:war_hammer"</span><span class="p">:</span><span class="w"> </span><span class="s2">"example:flight_pose.hammer"</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="p">}</span>
 </code></pre></div>
 <table>
 <thead>

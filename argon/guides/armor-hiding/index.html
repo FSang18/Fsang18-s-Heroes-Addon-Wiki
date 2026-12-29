@@ -1053,6 +1053,7 @@
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nt">"hide_armor_slots"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"chest"</span><span class="p">]</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span>
 </code></pre></div>
+<p>When two pieces should be hidden, list both slots. A layer only cuts into the slots in its own <code>hide_armor_slots</code>, so a hood set to <code>head</code> never clears pixels from a chestplate.</p>
 <h2 id="hide_armor_overlap">hide_armor_overlap</h2>
 <p>Used with <code>hide_armor_slots</code>. Instead of removing the whole outer shell, only the pixels this layer covers are cleared.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
